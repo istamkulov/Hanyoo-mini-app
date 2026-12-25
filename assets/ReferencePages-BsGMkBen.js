@@ -1,0 +1,1 @@
+import{j as e}from"./index-C5oUmmsp.js";import{F as t}from"./FoundationsLibrary-De0StZbM.js";import"./rotate-ccw-CEwXVMvH.js";function n(){return e.jsx(t,{section:"time"})}function m(){return e.jsx(t,{section:"numbers"})}export{m as NumbersGuidePage,n as TimeGuidePage};

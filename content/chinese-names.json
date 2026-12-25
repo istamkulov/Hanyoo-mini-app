@@ -1,0 +1,2833 @@
+{
+  "version": 1,
+  "names": {
+    "руслан": {
+      "hanzi": "鲁斯兰",
+      "gender": "male"
+    },
+    "ruslan": {
+      "hanzi": "鲁斯兰",
+      "gender": "male"
+    },
+    "ruslon": {
+      "hanzi": "鲁斯兰",
+      "gender": "male"
+    },
+    "александр": {
+      "hanzi": "亚历山大",
+      "gender": "male"
+    },
+    "alexander": {
+      "hanzi": "亚历山大",
+      "gender": "male"
+    },
+    "aleksandr": {
+      "hanzi": "亚历山大",
+      "gender": "male"
+    },
+    "alexandr": {
+      "hanzi": "亚历山大",
+      "gender": "male"
+    },
+    "алексей": {
+      "hanzi": "阿列克谢",
+      "gender": "male"
+    },
+    "alexey": {
+      "hanzi": "阿列克谢",
+      "gender": "male"
+    },
+    "aleksei": {
+      "hanzi": "阿列克谢",
+      "gender": "male"
+    },
+    "alexei": {
+      "hanzi": "阿列克谢",
+      "gender": "male"
+    },
+    "дмитрий": {
+      "hanzi": "德米特里",
+      "gender": "male"
+    },
+    "dmitry": {
+      "hanzi": "德米特里",
+      "gender": "male"
+    },
+    "dmitri": {
+      "hanzi": "德米特里",
+      "gender": "male"
+    },
+    "dmitriy": {
+      "hanzi": "德米特里",
+      "gender": "male"
+    },
+    "иван": {
+      "hanzi": "伊万",
+      "gender": "male"
+    },
+    "ivan": {
+      "hanzi": "伊万",
+      "gender": "male"
+    },
+    "михаил": {
+      "hanzi": "米哈伊尔",
+      "gender": "male"
+    },
+    "mikhail": {
+      "hanzi": "米哈伊尔",
+      "gender": "male"
+    },
+    "mihail": {
+      "hanzi": "米哈伊尔",
+      "gender": "male"
+    },
+    "сергей": {
+      "hanzi": "谢尔盖",
+      "gender": "male"
+    },
+    "sergey": {
+      "hanzi": "谢尔盖",
+      "gender": "male"
+    },
+    "sergei": {
+      "hanzi": "谢尔盖",
+      "gender": "male"
+    },
+    "андрей": {
+      "hanzi": "安德烈",
+      "gender": "male"
+    },
+    "andrey": {
+      "hanzi": "安德烈",
+      "gender": "male"
+    },
+    "andrei": {
+      "hanzi": "安德烈",
+      "gender": "male"
+    },
+    "николай": {
+      "hanzi": "尼古拉",
+      "gender": "male"
+    },
+    "nikolai": {
+      "hanzi": "尼古拉",
+      "gender": "male"
+    },
+    "nikolay": {
+      "hanzi": "尼古拉",
+      "gender": "male"
+    },
+    "владимир": {
+      "hanzi": "弗拉基米尔",
+      "gender": "male"
+    },
+    "vladimir": {
+      "hanzi": "弗拉基米尔",
+      "gender": "male"
+    },
+    "артем": {
+      "hanzi": "阿尔乔姆",
+      "gender": "male"
+    },
+    "artyom": {
+      "hanzi": "阿尔乔姆",
+      "gender": "male"
+    },
+    "artem": {
+      "hanzi": "阿尔乔姆",
+      "gender": "male"
+    },
+    "даниил": {
+      "hanzi": "丹尼尔",
+      "gender": "male"
+    },
+    "данил": {
+      "hanzi": "丹尼尔",
+      "gender": "male"
+    },
+    "daniel": {
+      "hanzi": "丹尼尔",
+      "gender": "male"
+    },
+    "daniil": {
+      "hanzi": "丹尼尔",
+      "gender": "male"
+    },
+    "денис": {
+      "hanzi": "丹尼斯",
+      "gender": "male"
+    },
+    "denis": {
+      "hanzi": "丹尼斯",
+      "gender": "male"
+    },
+    "виктор": {
+      "hanzi": "维克托",
+      "gender": "male"
+    },
+    "victor": {
+      "hanzi": "维克托",
+      "gender": "male"
+    },
+    "viktor": {
+      "hanzi": "维克托",
+      "gender": "male"
+    },
+    "павел": {
+      "hanzi": "帕维尔",
+      "gender": "male"
+    },
+    "pavel": {
+      "hanzi": "帕维尔",
+      "gender": "male"
+    },
+    "роман": {
+      "hanzi": "罗曼",
+      "gender": "male"
+    },
+    "roman": {
+      "hanzi": "罗曼",
+      "gender": "male"
+    },
+    "марк": {
+      "hanzi": "马克",
+      "gender": "male"
+    },
+    "mark": {
+      "hanzi": "马克",
+      "gender": "male"
+    },
+    "максим": {
+      "hanzi": "马克西姆",
+      "gender": "male"
+    },
+    "maxim": {
+      "hanzi": "马克西姆",
+      "gender": "male"
+    },
+    "maksim": {
+      "hanzi": "马克西姆",
+      "gender": "male"
+    },
+    "олег": {
+      "hanzi": "奥列格",
+      "gender": "male"
+    },
+    "oleg": {
+      "hanzi": "奥列格",
+      "gender": "male"
+    },
+    "игорь": {
+      "hanzi": "伊戈尔",
+      "gender": "male"
+    },
+    "igor": {
+      "hanzi": "伊戈尔",
+      "gender": "male"
+    },
+    "константин": {
+      "hanzi": "康斯坦丁",
+      "gender": "male"
+    },
+    "konstantin": {
+      "hanzi": "康斯坦丁",
+      "gender": "male"
+    },
+    "евгений": {
+      "hanzi": "叶夫根尼",
+      "gender": "male"
+    },
+    "evgeny": {
+      "hanzi": "叶夫根尼",
+      "gender": "male"
+    },
+    "yevgeniy": {
+      "hanzi": "叶夫根尼",
+      "gender": "male"
+    },
+    "тимур": {
+      "hanzi": "季穆尔",
+      "gender": "male"
+    },
+    "timur": {
+      "hanzi": "季穆尔",
+      "gender": "male"
+    },
+    "амир": {
+      "hanzi": "阿米尔",
+      "gender": "male"
+    },
+    "amir": {
+      "hanzi": "阿米尔",
+      "gender": "male"
+    },
+    "али": {
+      "hanzi": "阿利",
+      "gender": "male"
+    },
+    "ali": {
+      "hanzi": "阿利",
+      "gender": "male"
+    },
+    "мухаммад": {
+      "hanzi": "穆罕默德",
+      "gender": "male"
+    },
+    "muhammad": {
+      "hanzi": "穆罕默德",
+      "gender": "male"
+    },
+    "mohammad": {
+      "hanzi": "穆罕默德",
+      "gender": "male"
+    },
+    "mohammed": {
+      "hanzi": "穆罕默德",
+      "gender": "male"
+    },
+    "ахмад": {
+      "hanzi": "阿赫马德",
+      "gender": "male"
+    },
+    "ахмед": {
+      "hanzi": "阿赫马德",
+      "gender": "male"
+    },
+    "ahmad": {
+      "hanzi": "阿赫马德",
+      "gender": "male"
+    },
+    "ahmed": {
+      "hanzi": "阿赫马德",
+      "gender": "male"
+    },
+    "фаррух": {
+      "hanzi": "法鲁赫",
+      "gender": "male"
+    },
+    "фарух": {
+      "hanzi": "法鲁赫",
+      "gender": "male"
+    },
+    "farrukh": {
+      "hanzi": "法鲁赫",
+      "gender": "male"
+    },
+    "farukh": {
+      "hanzi": "法鲁赫",
+      "gender": "male"
+    },
+    "farrux": {
+      "hanzi": "法鲁赫",
+      "gender": "male"
+    },
+    "джамшед": {
+      "hanzi": "贾姆谢德",
+      "gender": "male"
+    },
+    "ҷамшед": {
+      "hanzi": "贾姆谢德",
+      "gender": "male"
+    },
+    "жамшид": {
+      "hanzi": "贾姆希德",
+      "gender": "male"
+    },
+    "jamshid": {
+      "hanzi": "贾姆希德",
+      "gender": "male"
+    },
+    "jamshed": {
+      "hanzi": "贾姆谢德",
+      "gender": "male"
+    },
+    "дилшод": {
+      "hanzi": "迪尔肖德",
+      "gender": "male"
+    },
+    "dilshod": {
+      "hanzi": "迪尔肖德",
+      "gender": "male"
+    },
+    "бехруз": {
+      "hanzi": "别赫鲁兹",
+      "gender": "male"
+    },
+    "беҳрӯз": {
+      "hanzi": "别赫鲁兹",
+      "gender": "male"
+    },
+    "behruz": {
+      "hanzi": "别赫鲁兹",
+      "gender": "male"
+    },
+    "behrooz": {
+      "hanzi": "别赫鲁兹",
+      "gender": "male"
+    },
+    "бахтиер": {
+      "hanzi": "巴赫蒂约尔",
+      "gender": "male"
+    },
+    "бахтиёр": {
+      "hanzi": "巴赫蒂约尔",
+      "gender": "male"
+    },
+    "baxtiyor": {
+      "hanzi": "巴赫蒂约尔",
+      "gender": "male"
+    },
+    "bakhtiyor": {
+      "hanzi": "巴赫蒂约尔",
+      "gender": "male"
+    },
+    "шухрат": {
+      "hanzi": "舒赫拉特",
+      "gender": "male"
+    },
+    "шуҳрат": {
+      "hanzi": "舒赫拉特",
+      "gender": "male"
+    },
+    "shuhrat": {
+      "hanzi": "舒赫拉特",
+      "gender": "male"
+    },
+    "shukhrat": {
+      "hanzi": "舒赫拉特",
+      "gender": "male"
+    },
+    "азиз": {
+      "hanzi": "阿齐兹",
+      "gender": "male"
+    },
+    "aziz": {
+      "hanzi": "阿齐兹",
+      "gender": "male"
+    },
+    "искандар": {
+      "hanzi": "伊斯坎达尔",
+      "gender": "male"
+    },
+    "iskandar": {
+      "hanzi": "伊斯坎达尔",
+      "gender": "male"
+    },
+    "отабек": {
+      "hanzi": "奥塔别克",
+      "gender": "male"
+    },
+    "otabek": {
+      "hanzi": "奥塔别克",
+      "gender": "male"
+    },
+    "улугбек": {
+      "hanzi": "乌卢格别克",
+      "gender": "male"
+    },
+    "улуғбек": {
+      "hanzi": "乌卢格别克",
+      "gender": "male"
+    },
+    "ulugbek": {
+      "hanzi": "乌卢格别克",
+      "gender": "male"
+    },
+    "ulug'bek": {
+      "hanzi": "乌卢格别克",
+      "gender": "male"
+    },
+    "шерзод": {
+      "hanzi": "舍尔佐德",
+      "gender": "male"
+    },
+    "sherzod": {
+      "hanzi": "舍尔佐德",
+      "gender": "male"
+    },
+    "алишер": {
+      "hanzi": "阿利舍尔",
+      "gender": "male"
+    },
+    "alisher": {
+      "hanzi": "阿利舍尔",
+      "gender": "male"
+    },
+    "шавкат": {
+      "hanzi": "沙夫卡特",
+      "gender": "male"
+    },
+    "shavkat": {
+      "hanzi": "沙夫卡特",
+      "gender": "male"
+    },
+    "рустам": {
+      "hanzi": "鲁斯塔姆",
+      "gender": "male"
+    },
+    "rustam": {
+      "hanzi": "鲁斯塔姆",
+      "gender": "male"
+    },
+    "рашид": {
+      "hanzi": "拉希德",
+      "gender": "male"
+    },
+    "rashid": {
+      "hanzi": "拉希德",
+      "gender": "male"
+    },
+    "фарид": {
+      "hanzi": "法里德",
+      "gender": "male"
+    },
+    "farid": {
+      "hanzi": "法里德",
+      "gender": "male"
+    },
+    "фарход": {
+      "hanzi": "法尔霍德",
+      "gender": "male"
+    },
+    "фарҳод": {
+      "hanzi": "法尔霍德",
+      "gender": "male"
+    },
+    "farhod": {
+      "hanzi": "法尔霍德",
+      "gender": "male"
+    },
+    "farkhod": {
+      "hanzi": "法尔霍德",
+      "gender": "male"
+    },
+    "сомон": {
+      "hanzi": "索蒙",
+      "gender": "male"
+    },
+    "somon": {
+      "hanzi": "索蒙",
+      "gender": "male"
+    },
+    "исмоил": {
+      "hanzi": "伊斯莫伊尔",
+      "gender": "male"
+    },
+    "ismoil": {
+      "hanzi": "伊斯莫伊尔",
+      "gender": "male"
+    },
+    "ismail": {
+      "hanzi": "伊斯莫伊尔",
+      "gender": "male"
+    },
+    "рахмон": {
+      "hanzi": "拉赫蒙",
+      "gender": "neutral"
+    },
+    "раҳмон": {
+      "hanzi": "拉赫蒙",
+      "gender": "male"
+    },
+    "rahmon": {
+      "hanzi": "拉赫蒙",
+      "gender": "neutral"
+    },
+    "эмомали": {
+      "hanzi": "埃莫马利",
+      "gender": "male"
+    },
+    "emomali": {
+      "hanzi": "埃莫马利",
+      "gender": "male"
+    },
+    "истамкулов": {
+      "hanzi": "伊斯塔姆库洛夫",
+      "gender": "neutral"
+    },
+    "istamkulov": {
+      "hanzi": "伊斯塔姆库洛夫",
+      "gender": "neutral"
+    },
+    "иванов": {
+      "hanzi": "伊万诺夫",
+      "gender": "neutral"
+    },
+    "ivanov": {
+      "hanzi": "伊万诺夫",
+      "gender": "neutral"
+    },
+    "петров": {
+      "hanzi": "彼得罗夫",
+      "gender": "neutral"
+    },
+    "petrov": {
+      "hanzi": "彼得罗夫",
+      "gender": "neutral"
+    },
+    "смирнов": {
+      "hanzi": "斯米尔诺夫",
+      "gender": "neutral"
+    },
+    "smirnov": {
+      "hanzi": "斯米尔诺夫",
+      "gender": "neutral"
+    },
+    "смит": {
+      "hanzi": "史密斯",
+      "gender": "neutral"
+    },
+    "smith": {
+      "hanzi": "史密斯",
+      "gender": "neutral"
+    },
+    "джонсон": {
+      "hanzi": "约翰逊",
+      "gender": "neutral"
+    },
+    "johnson": {
+      "hanzi": "约翰逊",
+      "gender": "neutral"
+    },
+    "браун": {
+      "hanzi": "布朗",
+      "gender": "neutral"
+    },
+    "brown": {
+      "hanzi": "布朗",
+      "gender": "neutral"
+    },
+    "уильямс": {
+      "hanzi": "威廉姆斯",
+      "gender": "neutral"
+    },
+    "williams": {
+      "hanzi": "威廉姆斯",
+      "gender": "neutral"
+    },
+    "анна": {
+      "hanzi": "安娜",
+      "gender": "female"
+    },
+    "anna": {
+      "hanzi": "安娜",
+      "gender": "female"
+    },
+    "мария": {
+      "hanzi": "玛丽亚",
+      "gender": "female"
+    },
+    "maria": {
+      "hanzi": "玛丽亚",
+      "gender": "female"
+    },
+    "mariya": {
+      "hanzi": "玛丽亚",
+      "gender": "female"
+    },
+    "екатерина": {
+      "hanzi": "叶卡捷琳娜",
+      "gender": "female"
+    },
+    "ekaterina": {
+      "hanzi": "叶卡捷琳娜",
+      "gender": "female"
+    },
+    "yekaterina": {
+      "hanzi": "叶卡捷琳娜",
+      "gender": "female"
+    },
+    "анастасия": {
+      "hanzi": "阿纳斯塔西娅",
+      "gender": "female"
+    },
+    "anastasia": {
+      "hanzi": "阿纳斯塔西娅",
+      "gender": "female"
+    },
+    "anastasiya": {
+      "hanzi": "阿纳斯塔西娅",
+      "gender": "female"
+    },
+    "ольга": {
+      "hanzi": "奥尔加",
+      "gender": "female"
+    },
+    "olga": {
+      "hanzi": "奥尔加",
+      "gender": "female"
+    },
+    "елена": {
+      "hanzi": "叶莲娜",
+      "gender": "female"
+    },
+    "elena": {
+      "hanzi": "叶莲娜",
+      "gender": "female"
+    },
+    "yelena": {
+      "hanzi": "叶莲娜",
+      "gender": "female"
+    },
+    "наталья": {
+      "hanzi": "纳塔利娅",
+      "gender": "female"
+    },
+    "наталия": {
+      "hanzi": "纳塔利娅",
+      "gender": "female"
+    },
+    "natalia": {
+      "hanzi": "纳塔利娅",
+      "gender": "female"
+    },
+    "natalya": {
+      "hanzi": "纳塔利娅",
+      "gender": "female"
+    },
+    "ирина": {
+      "hanzi": "伊琳娜",
+      "gender": "female"
+    },
+    "irina": {
+      "hanzi": "伊琳娜",
+      "gender": "female"
+    },
+    "татьяна": {
+      "hanzi": "塔季娅娜",
+      "gender": "female"
+    },
+    "tatiana": {
+      "hanzi": "塔季娅娜",
+      "gender": "female"
+    },
+    "tatyana": {
+      "hanzi": "塔季娅娜",
+      "gender": "female"
+    },
+    "юлия": {
+      "hanzi": "尤利娅",
+      "gender": "female"
+    },
+    "julia": {
+      "hanzi": "尤利娅",
+      "gender": "female"
+    },
+    "yulia": {
+      "hanzi": "尤利娅",
+      "gender": "female"
+    },
+    "софия": {
+      "hanzi": "索菲娅",
+      "gender": "female"
+    },
+    "софья": {
+      "hanzi": "索菲娅",
+      "gender": "female"
+    },
+    "sofia": {
+      "hanzi": "索菲娅",
+      "gender": "female"
+    },
+    "sophia": {
+      "hanzi": "索菲娅",
+      "gender": "female"
+    },
+    "дарья": {
+      "hanzi": "达里娅",
+      "gender": "female"
+    },
+    "дария": {
+      "hanzi": "达里娅",
+      "gender": "female"
+    },
+    "daria": {
+      "hanzi": "达里娅",
+      "gender": "female"
+    },
+    "darya": {
+      "hanzi": "达里娅",
+      "gender": "female"
+    },
+    "алина": {
+      "hanzi": "阿丽娜",
+      "gender": "female"
+    },
+    "alina": {
+      "hanzi": "阿丽娜",
+      "gender": "female"
+    },
+    "виктория": {
+      "hanzi": "维多利娅",
+      "gender": "female"
+    },
+    "victoria": {
+      "hanzi": "维多利娅",
+      "gender": "female"
+    },
+    "viktoriya": {
+      "hanzi": "维多利娅",
+      "gender": "female"
+    },
+    "полина": {
+      "hanzi": "波琳娜",
+      "gender": "female"
+    },
+    "polina": {
+      "hanzi": "波琳娜",
+      "gender": "female"
+    },
+    "светлана": {
+      "hanzi": "斯韦特兰娜",
+      "gender": "female"
+    },
+    "svetlana": {
+      "hanzi": "斯韦特兰娜",
+      "gender": "female"
+    },
+    "валентина": {
+      "hanzi": "瓦伦蒂娜",
+      "gender": "female"
+    },
+    "valentina": {
+      "hanzi": "瓦伦蒂娜",
+      "gender": "female"
+    },
+    "лилия": {
+      "hanzi": "莉莉娅",
+      "gender": "female"
+    },
+    "lilia": {
+      "hanzi": "莉莉娅",
+      "gender": "female"
+    },
+    "liliya": {
+      "hanzi": "莉莉娅",
+      "gender": "female"
+    },
+    "фатима": {
+      "hanzi": "法蒂玛",
+      "gender": "female"
+    },
+    "fatima": {
+      "hanzi": "法蒂玛",
+      "gender": "female"
+    },
+    "мадина": {
+      "hanzi": "玛迪娜",
+      "gender": "female"
+    },
+    "madina": {
+      "hanzi": "玛迪娜",
+      "gender": "female"
+    },
+    "зарина": {
+      "hanzi": "扎里娜",
+      "gender": "female"
+    },
+    "zarina": {
+      "hanzi": "扎里娜",
+      "gender": "female"
+    },
+    "нигина": {
+      "hanzi": "妮吉娜",
+      "gender": "female"
+    },
+    "nigina": {
+      "hanzi": "妮吉娜",
+      "gender": "female"
+    },
+    "дилноза": {
+      "hanzi": "迪尔诺扎",
+      "gender": "female"
+    },
+    "dilnoza": {
+      "hanzi": "迪尔诺扎",
+      "gender": "female"
+    },
+    "гуль": {
+      "hanzi": "古丽",
+      "gender": "female"
+    },
+    "гул": {
+      "hanzi": "古丽",
+      "gender": "female"
+    },
+    "gul": {
+      "hanzi": "古丽",
+      "gender": "female"
+    },
+    "гульнара": {
+      "hanzi": "古丽娜拉",
+      "gender": "female"
+    },
+    "гулнора": {
+      "hanzi": "古丽娜拉",
+      "gender": "female"
+    },
+    "gulnara": {
+      "hanzi": "古丽娜拉",
+      "gender": "female"
+    },
+    "gulnora": {
+      "hanzi": "古丽娜拉",
+      "gender": "female"
+    },
+    "малика": {
+      "hanzi": "玛丽卡",
+      "gender": "female"
+    },
+    "malika": {
+      "hanzi": "玛丽卡",
+      "gender": "female"
+    },
+    "шахноза": {
+      "hanzi": "沙赫诺扎",
+      "gender": "female"
+    },
+    "shahnoza": {
+      "hanzi": "沙赫诺扎",
+      "gender": "female"
+    },
+    "shakhnoza": {
+      "hanzi": "沙赫诺扎",
+      "gender": "female"
+    },
+    "зухра": {
+      "hanzi": "祖赫拉",
+      "gender": "female"
+    },
+    "зуҳро": {
+      "hanzi": "祖赫拉",
+      "gender": "female"
+    },
+    "zuhra": {
+      "hanzi": "祖赫拉",
+      "gender": "female"
+    },
+    "zuhro": {
+      "hanzi": "祖赫拉",
+      "gender": "female"
+    },
+    "фарзона": {
+      "hanzi": "法尔佐娜",
+      "gender": "female"
+    },
+    "farzona": {
+      "hanzi": "法尔佐娜",
+      "gender": "female"
+    },
+    "мунира": {
+      "hanzi": "穆尼拉",
+      "gender": "female"
+    },
+    "munira": {
+      "hanzi": "穆尼拉",
+      "gender": "female"
+    },
+    "лайло": {
+      "hanzi": "莱洛",
+      "gender": "female"
+    },
+    "лола": {
+      "hanzi": "莱洛",
+      "gender": "female"
+    },
+    "laylo": {
+      "hanzi": "莱洛",
+      "gender": "female"
+    },
+    "lola": {
+      "hanzi": "莱洛",
+      "gender": "female"
+    },
+    "джеймс": {
+      "hanzi": "詹姆斯",
+      "gender": "male"
+    },
+    "james": {
+      "hanzi": "詹姆斯",
+      "gender": "male"
+    },
+    "джон": {
+      "hanzi": "约翰",
+      "gender": "male"
+    },
+    "john": {
+      "hanzi": "约翰",
+      "gender": "male"
+    },
+    "уильям": {
+      "hanzi": "威廉",
+      "gender": "male"
+    },
+    "william": {
+      "hanzi": "威廉",
+      "gender": "male"
+    },
+    "майкл": {
+      "hanzi": "迈克尔",
+      "gender": "male"
+    },
+    "michael": {
+      "hanzi": "迈克尔",
+      "gender": "male"
+    },
+    "дэвид": {
+      "hanzi": "大卫",
+      "gender": "male"
+    },
+    "давид": {
+      "hanzi": "大卫",
+      "gender": "male"
+    },
+    "david": {
+      "hanzi": "大卫",
+      "gender": "male"
+    },
+    "роберт": {
+      "hanzi": "罗伯特",
+      "gender": "male"
+    },
+    "robert": {
+      "hanzi": "罗伯特",
+      "gender": "male"
+    },
+    "томас": {
+      "hanzi": "托马斯",
+      "gender": "male"
+    },
+    "thomas": {
+      "hanzi": "托马斯",
+      "gender": "male"
+    },
+    "джордж": {
+      "hanzi": "乔治",
+      "gender": "male"
+    },
+    "george": {
+      "hanzi": "乔治",
+      "gender": "male"
+    },
+    "чарльз": {
+      "hanzi": "查尔斯",
+      "gender": "male"
+    },
+    "charles": {
+      "hanzi": "查尔斯",
+      "gender": "male"
+    },
+    "генри": {
+      "hanzi": "亨利",
+      "gender": "male"
+    },
+    "henry": {
+      "hanzi": "亨利",
+      "gender": "male"
+    },
+    "эдвард": {
+      "hanzi": "爱德华",
+      "gender": "male"
+    },
+    "edward": {
+      "hanzi": "爱德华",
+      "gender": "male"
+    },
+    "оливер": {
+      "hanzi": "奥利弗",
+      "gender": "male"
+    },
+    "oliver": {
+      "hanzi": "奥利弗",
+      "gender": "male"
+    },
+    "джек": {
+      "hanzi": "杰克",
+      "gender": "male"
+    },
+    "jack": {
+      "hanzi": "杰克",
+      "gender": "male"
+    },
+    "гарри": {
+      "hanzi": "哈里",
+      "gender": "male"
+    },
+    "харри": {
+      "hanzi": "哈里",
+      "gender": "male"
+    },
+    "harry": {
+      "hanzi": "哈里",
+      "gender": "male"
+    },
+    "лиам": {
+      "hanzi": "利亚姆",
+      "gender": "male"
+    },
+    "liam": {
+      "hanzi": "利亚姆",
+      "gender": "male"
+    },
+    "ноа": {
+      "hanzi": "诺亚",
+      "gender": "male"
+    },
+    "ной": {
+      "hanzi": "诺亚",
+      "gender": "male"
+    },
+    "noah": {
+      "hanzi": "诺亚",
+      "gender": "male"
+    },
+    "итан": {
+      "hanzi": "伊桑",
+      "gender": "male"
+    },
+    "ethan": {
+      "hanzi": "伊桑",
+      "gender": "male"
+    },
+    "бенджамин": {
+      "hanzi": "本杰明",
+      "gender": "male"
+    },
+    "benjamin": {
+      "hanzi": "本杰明",
+      "gender": "male"
+    },
+    "эмма": {
+      "hanzi": "艾玛",
+      "gender": "female"
+    },
+    "emma": {
+      "hanzi": "艾玛",
+      "gender": "female"
+    },
+    "оливия": {
+      "hanzi": "奥利维娅",
+      "gender": "female"
+    },
+    "olivia": {
+      "hanzi": "奥利维娅",
+      "gender": "female"
+    },
+    "эмили": {
+      "hanzi": "艾米莉",
+      "gender": "female"
+    },
+    "emily": {
+      "hanzi": "艾米莉",
+      "gender": "female"
+    },
+    "элизабет": {
+      "hanzi": "伊丽莎白",
+      "gender": "female"
+    },
+    "elizabeth": {
+      "hanzi": "伊丽莎白",
+      "gender": "female"
+    },
+    "шарлотта": {
+      "hanzi": "夏洛特",
+      "gender": "female"
+    },
+    "charlotte": {
+      "hanzi": "夏洛特",
+      "gender": "female"
+    },
+    "ава": {
+      "hanzi": "艾娃",
+      "gender": "female"
+    },
+    "эва": {
+      "hanzi": "艾娃",
+      "gender": "female"
+    },
+    "ava": {
+      "hanzi": "艾娃",
+      "gender": "female"
+    },
+    "мия": {
+      "hanzi": "米娅",
+      "gender": "female"
+    },
+    "mia": {
+      "hanzi": "米娅",
+      "gender": "female"
+    },
+    "изабелла": {
+      "hanzi": "伊莎贝拉",
+      "gender": "female"
+    },
+    "isabella": {
+      "hanzi": "伊莎贝拉",
+      "gender": "female"
+    },
+    "эми": {
+      "hanzi": "艾米",
+      "gender": "female"
+    },
+    "amy": {
+      "hanzi": "艾米",
+      "gender": "female"
+    },
+    "грейс": {
+      "hanzi": "格蕾丝",
+      "gender": "female"
+    },
+    "grace": {
+      "hanzi": "格蕾丝",
+      "gender": "female"
+    },
+    "люси": {
+      "hanzi": "露西",
+      "gender": "female"
+    },
+    "lucy": {
+      "hanzi": "露西",
+      "gender": "female"
+    },
+    "сара": {
+      "hanzi": "莎拉",
+      "gender": "female"
+    },
+    "sarah": {
+      "hanzi": "莎拉",
+      "gender": "female"
+    },
+    "sara": {
+      "hanzi": "莎拉",
+      "gender": "female"
+    },
+    "алекс": {
+      "hanzi": "亚历克斯",
+      "gender": "neutral"
+    },
+    "alex": {
+      "hanzi": "亚历克斯",
+      "gender": "neutral"
+    },
+    "тейлор": {
+      "hanzi": "泰勒",
+      "gender": "neutral"
+    },
+    "taylor": {
+      "hanzi": "泰勒",
+      "gender": "neutral"
+    },
+    "джордан": {
+      "hanzi": "乔丹",
+      "gender": "neutral"
+    },
+    "jordan": {
+      "hanzi": "乔丹",
+      "gender": "neutral"
+    },
+    "сэм": {
+      "hanzi": "萨姆",
+      "gender": "neutral"
+    },
+    "sam": {
+      "hanzi": "萨姆",
+      "gender": "neutral"
+    },
+    "иванова": {
+      "hanzi": "伊万诺娃",
+      "gender": "neutral"
+    },
+    "ivanova": {
+      "hanzi": "伊万诺娃",
+      "gender": "neutral"
+    },
+    "петрова": {
+      "hanzi": "彼得罗娃",
+      "gender": "neutral"
+    },
+    "petrova": {
+      "hanzi": "彼得罗娃",
+      "gender": "neutral"
+    },
+    "смирнова": {
+      "hanzi": "斯米尔诺娃",
+      "gender": "neutral"
+    },
+    "smirnova": {
+      "hanzi": "斯米尔诺娃",
+      "gender": "neutral"
+    },
+    "каримов": {
+      "hanzi": "卡里莫夫",
+      "gender": "neutral"
+    },
+    "karimov": {
+      "hanzi": "卡里莫夫",
+      "gender": "neutral"
+    },
+    "каримова": {
+      "hanzi": "卡里莫娃",
+      "gender": "neutral"
+    },
+    "karimova": {
+      "hanzi": "卡里莫娃",
+      "gender": "neutral"
+    },
+    "рахимов": {
+      "hanzi": "拉希莫夫",
+      "gender": "neutral"
+    },
+    "rahimov": {
+      "hanzi": "拉希莫夫",
+      "gender": "neutral"
+    },
+    "назаров": {
+      "hanzi": "纳扎罗夫",
+      "gender": "neutral"
+    },
+    "nazarov": {
+      "hanzi": "纳扎罗夫",
+      "gender": "neutral"
+    },
+    "мирзиеев": {
+      "hanzi": "米尔济约耶夫",
+      "gender": "neutral"
+    },
+    "mirziyoyev": {
+      "hanzi": "米尔济约耶夫",
+      "gender": "neutral"
+    },
+    "рустамов": {
+      "hanzi": "鲁斯塔莫夫",
+      "gender": "neutral"
+    },
+    "rustamov": {
+      "hanzi": "鲁斯塔莫夫",
+      "gender": "neutral"
+    },
+    "алишерович": {
+      "hanzi": "阿利舍罗维奇",
+      "gender": "neutral"
+    },
+    "alisherovich": {
+      "hanzi": "阿利舍罗维奇",
+      "gender": "neutral"
+    },
+    "рустамович": {
+      "hanzi": "鲁斯塔莫维奇",
+      "gender": "neutral"
+    },
+    "rustamovich": {
+      "hanzi": "鲁斯塔莫维奇",
+      "gender": "neutral"
+    },
+    "иванович": {
+      "hanzi": "伊万诺维奇",
+      "gender": "neutral"
+    },
+    "ivanovich": {
+      "hanzi": "伊万诺维奇",
+      "gender": "neutral"
+    },
+    "сергеевич": {
+      "hanzi": "谢尔盖耶维奇",
+      "gender": "neutral"
+    },
+    "sergeevich": {
+      "hanzi": "谢尔盖耶维奇",
+      "gender": "neutral"
+    },
+    "александрович": {
+      "hanzi": "亚历山德罗维奇",
+      "gender": "neutral"
+    },
+    "aleksandrovich": {
+      "hanzi": "亚历山德罗维奇",
+      "gender": "neutral"
+    },
+    "михайлович": {
+      "hanzi": "米哈伊洛维奇",
+      "gender": "neutral"
+    },
+    "mikhailovich": {
+      "hanzi": "米哈伊洛维奇",
+      "gender": "neutral"
+    },
+    "ивановна": {
+      "hanzi": "伊万诺夫娜",
+      "gender": "neutral"
+    },
+    "ivanovna": {
+      "hanzi": "伊万诺夫娜",
+      "gender": "neutral"
+    },
+    "сергеевна": {
+      "hanzi": "谢尔盖耶夫娜",
+      "gender": "neutral"
+    },
+    "sergeevna": {
+      "hanzi": "谢尔盖耶夫娜",
+      "gender": "neutral"
+    },
+    "александровна": {
+      "hanzi": "亚历山德罗夫娜",
+      "gender": "neutral"
+    },
+    "aleksandrovna": {
+      "hanzi": "亚历山德罗夫娜",
+      "gender": "neutral"
+    },
+    "михайловна": {
+      "hanzi": "米哈伊洛夫娜",
+      "gender": "neutral"
+    },
+    "mikhailovna": {
+      "hanzi": "米哈伊洛夫娜",
+      "gender": "neutral"
+    }
+  },
+  "characters": {
+    "丁": {
+      "pinyin": "dīng",
+      "russian": "дин",
+      "meaning": "китайская фамилия Дин"
+    },
+    "万": {
+      "pinyin": "wàn",
+      "russian": "вань",
+      "meaning": "десять тысяч; множество"
+    },
+    "丝": {
+      "pinyin": "sī",
+      "russian": "сы",
+      "meaning": "шёлк"
+    },
+    "丹": {
+      "pinyin": "dān",
+      "russian": "дань",
+      "meaning": "киноварь; искренность"
+    },
+    "丽": {
+      "pinyin": "lì",
+      "russian": "ли",
+      "meaning": "красота"
+    },
+    "乌": {
+      "pinyin": "wū",
+      "russian": "у",
+      "meaning": "фонетический знак «у» в иностранных именах"
+    },
+    "乐": {
+      "pinyin": "lè",
+      "russian": "лэ",
+      "meaning": "радость"
+    },
+    "乔": {
+      "pinyin": "qiáo",
+      "russian": "цяо",
+      "meaning": "высокий; китайская фамилия Цяо"
+    },
+    "云": {
+      "pinyin": "yún",
+      "russian": "юнь",
+      "meaning": "облако"
+    },
+    "亚": {
+      "pinyin": "yà",
+      "russian": "я",
+      "meaning": "Азия; употребляется в иностранных именах"
+    },
+    "亨": {
+      "pinyin": "hēng",
+      "russian": "хэн",
+      "meaning": "успех, благополучие"
+    },
+    "什": {
+      "pinyin": "shí",
+      "russian": "шэнь",
+      "meaning": "фонетический знак «ши» в иностранных именах"
+    },
+    "伊": {
+      "pinyin": "yī",
+      "russian": "и",
+      "meaning": "он, она; китайская фамилия И"
+    },
+    "伦": {
+      "pinyin": "lún",
+      "russian": "лунь",
+      "meaning": "этика, отношения"
+    },
+    "伯": {
+      "pinyin": "bó",
+      "russian": "бо",
+      "meaning": "старший; фонетический знак «бо»"
+    },
+    "佐": {
+      "pinyin": "zuǒ",
+      "russian": "цзо",
+      "meaning": "помогать"
+    },
+    "何": {
+      "pinyin": "hé",
+      "russian": "хэ",
+      "meaning": "китайская фамилия Хэ"
+    },
+    "佩": {
+      "pinyin": "pèi",
+      "russian": "пэй",
+      "meaning": "носить украшение; уважать"
+    },
+    "俊": {
+      "pinyin": "jùn",
+      "russian": "цзюнь",
+      "meaning": "талантливый, выдающийся"
+    },
+    "修": {
+      "pinyin": "xiū",
+      "russian": "сю",
+      "meaning": "совершенствоваться"
+    },
+    "克": {
+      "pinyin": "kè",
+      "russian": "кэ",
+      "meaning": "преодолевать, достигать"
+    },
+    "兰": {
+      "pinyin": "lán",
+      "russian": "лань",
+      "meaning": "орхидея"
+    },
+    "兹": {
+      "pinyin": "zī",
+      "russian": "цзы",
+      "meaning": "этот; фонетический знак «цзы»"
+    },
+    "内": {
+      "pinyin": "nèi",
+      "russian": "нэй",
+      "meaning": "внутри"
+    },
+    "切": {
+      "pinyin": "qiè",
+      "russian": "це",
+      "meaning": "точный, близкий"
+    },
+    "列": {
+      "pinyin": "liè",
+      "russian": "ле",
+      "meaning": "ряд, порядок"
+    },
+    "利": {
+      "pinyin": "lì",
+      "russian": "ли",
+      "meaning": "польза, успех"
+    },
+    "别": {
+      "pinyin": "bié",
+      "russian": "бе",
+      "meaning": "различать; фонетический знак «бе»"
+    },
+    "加": {
+      "pinyin": "jiā",
+      "russian": "цзя",
+      "meaning": "добавлять"
+    },
+    "努": {
+      "pinyin": "nǔ",
+      "russian": "ну",
+      "meaning": "стараться"
+    },
+    "勒": {
+      "pinyin": "lēi",
+      "russian": "лэй",
+      "meaning": "вырезать, гравировать; фонетический знак «лэ»"
+    },
+    "华": {
+      "pinyin": "huá",
+      "russian": "хуа",
+      "meaning": "культура, великолепие"
+    },
+    "博": {
+      "pinyin": "bó",
+      "russian": "бо",
+      "meaning": "широкий кругозор, эрудиция"
+    },
+    "卡": {
+      "pinyin": "kǎ",
+      "russian": "ка",
+      "meaning": "карточка; фонетический знак «ка»"
+    },
+    "卢": {
+      "pinyin": "lú",
+      "russian": "лу",
+      "meaning": "китайская фамилия Лу"
+    },
+    "卫": {
+      "pinyin": "wèi",
+      "russian": "вэй",
+      "meaning": "защищать"
+    },
+    "历": {
+      "pinyin": "lì",
+      "russian": "ли",
+      "meaning": "история, опыт"
+    },
+    "古": {
+      "pinyin": "gǔ",
+      "russian": "гу",
+      "meaning": "древний"
+    },
+    "史": {
+      "pinyin": "shǐ",
+      "russian": "шы",
+      "meaning": "история; китайская фамилия Ши"
+    },
+    "叶": {
+      "pinyin": "yè",
+      "russian": "е",
+      "meaning": "лист; китайская фамилия Е"
+    },
+    "吉": {
+      "pinyin": "jí",
+      "russian": "цзи",
+      "meaning": "благоприятный, счастливый"
+    },
+    "吴": {
+      "pinyin": "wú",
+      "russian": "у",
+      "meaning": "китайская фамилия У"
+    },
+    "和": {
+      "pinyin": "hé",
+      "russian": "хэ",
+      "meaning": "гармония, мир"
+    },
+    "哈": {
+      "pinyin": "hā",
+      "russian": "ха",
+      "meaning": "фонетический знак «ха»"
+    },
+    "唐": {
+      "pinyin": "táng",
+      "russian": "тан",
+      "meaning": "китайская фамилия Тан; династия Тан"
+    },
+    "嘉": {
+      "pinyin": "jiā",
+      "russian": "цзя",
+      "meaning": "прекрасный, достойный похвалы"
+    },
+    "因": {
+      "pinyin": "yīn",
+      "russian": "инь",
+      "meaning": "причина"
+    },
+    "图": {
+      "pinyin": "tú",
+      "russian": "ту",
+      "meaning": "план, изображение"
+    },
+    "坎": {
+      "pinyin": "kǎn",
+      "russian": "кань",
+      "meaning": "фонетический знак «кань»"
+    },
+    "坦": {
+      "pinyin": "tǎn",
+      "russian": "тань",
+      "meaning": "ровный, открытый"
+    },
+    "埃": {
+      "pinyin": "āi",
+      "russian": "ай",
+      "meaning": "фонетический знак «ай/э»"
+    },
+    "基": {
+      "pinyin": "jī",
+      "russian": "цзи",
+      "meaning": "основа"
+    },
+    "塔": {
+      "pinyin": "tǎ",
+      "russian": "та",
+      "meaning": "башня"
+    },
+    "夏": {
+      "pinyin": "xià",
+      "russian": "ся",
+      "meaning": "лето; фамилия Ся"
+    },
+    "多": {
+      "pinyin": "duō",
+      "russian": "до",
+      "meaning": "много"
+    },
+    "大": {
+      "pinyin": "dà",
+      "russian": "да",
+      "meaning": "большой, великий"
+    },
+    "夫": {
+      "pinyin": "fū",
+      "russian": "фу",
+      "meaning": "мужчина; фонетический знак «фу»"
+    },
+    "奇": {
+      "pinyin": "qí",
+      "russian": "ци",
+      "meaning": "необычный, удивительный"
+    },
+    "奥": {
+      "pinyin": "ào",
+      "russian": "ао",
+      "meaning": "глубокий, сокровенный"
+    },
+    "妍": {
+      "pinyin": "yán",
+      "russian": "янь",
+      "meaning": "красота, изящество"
+    },
+    "妮": {
+      "pinyin": "nī",
+      "russian": "ни",
+      "meaning": "девушка; фонетический знак «ни»"
+    },
+    "姆": {
+      "pinyin": "mǔ",
+      "russian": "му",
+      "meaning": "фонетический знак «му» в иностранных именах"
+    },
+    "威": {
+      "pinyin": "wēi",
+      "russian": "вэй",
+      "meaning": "сила, достоинство"
+    },
+    "娃": {
+      "pinyin": "wá",
+      "russian": "ва",
+      "meaning": "ребёнок"
+    },
+    "娅": {
+      "pinyin": "yà",
+      "russian": "я",
+      "meaning": "иероглиф, употребляемый в женских именах"
+    },
+    "娜": {
+      "pinyin": "nà",
+      "russian": "на",
+      "meaning": "изящная, грациозная"
+    },
+    "婉": {
+      "pinyin": "wǎn",
+      "russian": "вань",
+      "meaning": "мягкая, изящная"
+    },
+    "子": {
+      "pinyin": "zǐ",
+      "russian": "цзы",
+      "meaning": "ребёнок; почтительное обращение"
+    },
+    "季": {
+      "pinyin": "jì",
+      "russian": "цзи",
+      "meaning": "сезон; китайская фамилия Цзи"
+    },
+    "宁": {
+      "pinyin": "níng",
+      "russian": "нин",
+      "meaning": "мир, спокойствие; китайская фамилия Нин"
+    },
+    "宇": {
+      "pinyin": "yǔ",
+      "russian": "юй",
+      "meaning": "простор, мир"
+    },
+    "安": {
+      "pinyin": "ān",
+      "russian": "ань",
+      "meaning": "спокойствие, безопасность; китайская фамилия Ань"
+    },
+    "密": {
+      "pinyin": "mì",
+      "russian": "ми",
+      "meaning": "близкий, тесный"
+    },
+    "富": {
+      "pinyin": "fù",
+      "russian": "фу",
+      "meaning": "изобилие"
+    },
+    "尔": {
+      "pinyin": "ěr",
+      "russian": "эр",
+      "meaning": "ты; фонетический знак в иностранных именах"
+    },
+    "尤": {
+      "pinyin": "yóu",
+      "russian": "ю",
+      "meaning": "особенный; фамилия Ю"
+    },
+    "尼": {
+      "pinyin": "ní",
+      "russian": "ни",
+      "meaning": "фонетический знак «ни»"
+    },
+    "山": {
+      "pinyin": "shān",
+      "russian": "шань",
+      "meaning": "гора"
+    },
+    "巴": {
+      "pinyin": "bā",
+      "russian": "ба",
+      "meaning": "китайская фамилия Ба; фонетический знак «ба»"
+    },
+    "布": {
+      "pinyin": "bù",
+      "russian": "бу",
+      "meaning": "ткань"
+    },
+    "希": {
+      "pinyin": "xī",
+      "russian": "си",
+      "meaning": "надежда"
+    },
+    "帕": {
+      "pinyin": "pà",
+      "russian": "па",
+      "meaning": "платок; фонетический знак «па»"
+    },
+    "库": {
+      "pinyin": "kù",
+      "russian": "ку",
+      "meaning": "хранилище"
+    },
+    "康": {
+      "pinyin": "kāng",
+      "russian": "кан",
+      "meaning": "здоровье, благополучие"
+    },
+    "廉": {
+      "pinyin": "lián",
+      "russian": "лянь",
+      "meaning": "честность, неподкупность"
+    },
+    "弗": {
+      "pinyin": "fú",
+      "russian": "фу",
+      "meaning": "фонетический знак «фу» в иностранных именах"
+    },
+    "张": {
+      "pinyin": "zhāng",
+      "russian": "чжан",
+      "meaning": "раскрывать; китайская фамилия Чжан"
+    },
+    "彼": {
+      "pinyin": "bǐ",
+      "russian": "би",
+      "meaning": "тот; фонетический знак «би»"
+    },
+    "得": {
+      "pinyin": "dé",
+      "russian": "дэ",
+      "meaning": "получать, достигать"
+    },
+    "德": {
+      "pinyin": "dé",
+      "russian": "дэ",
+      "meaning": "добродетель"
+    },
+    "思": {
+      "pinyin": "sī",
+      "russian": "сы",
+      "meaning": "мысль, размышление"
+    },
+    "恩": {
+      "pinyin": "ēn",
+      "russian": "энь",
+      "meaning": "доброта, благодарность"
+    },
+    "恰": {
+      "pinyin": "qià",
+      "russian": "ця",
+      "meaning": "как раз"
+    },
+    "悦": {
+      "pinyin": "yuè",
+      "russian": "юэ",
+      "meaning": "радость, удовольствие"
+    },
+    "戈": {
+      "pinyin": "gē",
+      "russian": "гэ",
+      "meaning": "древнее копьё; фамилия Гэ"
+    },
+    "扎": {
+      "pinyin": "zhā",
+      "russian": "чжа",
+      "meaning": "связывать; фонетический знак «чжа»"
+    },
+    "托": {
+      "pinyin": "tuō",
+      "russian": "то",
+      "meaning": "доверять, поддерживать"
+    },
+    "拉": {
+      "pinyin": "lā",
+      "russian": "ла",
+      "meaning": "тянуть; фонетический знак «ла»"
+    },
+    "捷": {
+      "pinyin": "jié",
+      "russian": "цзе",
+      "meaning": "успех, победа"
+    },
+    "文": {
+      "pinyin": "wén",
+      "russian": "вэнь",
+      "meaning": "письменность, культура"
+    },
+    "斯": {
+      "pinyin": "sī",
+      "russian": "сы",
+      "meaning": "этот, такой; фонетический знак «сы»"
+    },
+    "方": {
+      "pinyin": "fāng",
+      "russian": "фан",
+      "meaning": "направление; китайская фамилия Фан"
+    },
+    "日": {
+      "pinyin": "rì",
+      "russian": "жы",
+      "meaning": "солнце, день"
+    },
+    "昂": {
+      "pinyin": "áng",
+      "russian": "ан",
+      "meaning": "приподнятый, устремлённый вверх"
+    },
+    "明": {
+      "pinyin": "míng",
+      "russian": "мин",
+      "meaning": "светлый, ясный"
+    },
+    "普": {
+      "pinyin": "pǔ",
+      "russian": "пу",
+      "meaning": "общий, повсеместный"
+    },
+    "景": {
+      "pinyin": "jǐng",
+      "russian": "цзин",
+      "meaning": "пейзаж, свет"
+    },
+    "晴": {
+      "pinyin": "qíng",
+      "russian": "цин",
+      "meaning": "ясная погода"
+    },
+    "曼": {
+      "pinyin": "màn",
+      "russian": "мань",
+      "meaning": "протяжённый, изящный"
+    },
+    "朗": {
+      "pinyin": "lǎng",
+      "russian": "лан",
+      "meaning": "светлый, ясный"
+    },
+    "本": {
+      "pinyin": "běn",
+      "russian": "бэнь",
+      "meaning": "исток, основа"
+    },
+    "朱": {
+      "pinyin": "zhū",
+      "russian": "чжу",
+      "meaning": "киноварь; китайская фамилия Чжу"
+    },
+    "杜": {
+      "pinyin": "dù",
+      "russian": "ду",
+      "meaning": "китайская фамилия Ду"
+    },
+    "杨": {
+      "pinyin": "yáng",
+      "russian": "ян",
+      "meaning": "тополь; китайская фамилия Ян"
+    },
+    "杰": {
+      "pinyin": "jié",
+      "russian": "цзе",
+      "meaning": "выдающийся, талантливый"
+    },
+    "林": {
+      "pinyin": "lín",
+      "russian": "линь",
+      "meaning": "лес; китайская фамилия Линь"
+    },
+    "查": {
+      "pinyin": "chá",
+      "russian": "ча",
+      "meaning": "исследовать; фонетический знак «ча»"
+    },
+    "根": {
+      "pinyin": "gēn",
+      "russian": "гэнь",
+      "meaning": "корень, основа"
+    },
+    "格": {
+      "pinyin": "gé",
+      "russian": "гэ",
+      "meaning": "образец, стиль"
+    },
+    "桑": {
+      "pinyin": "sāng",
+      "russian": "сан",
+      "meaning": "шелковица; китайская фамилия Сан"
+    },
+    "梅": {
+      "pinyin": "méi",
+      "russian": "мэй",
+      "meaning": "цветок сливы"
+    },
+    "楚": {
+      "pinyin": "chǔ",
+      "russian": "чу",
+      "meaning": "ясный; историческое царство Чу"
+    },
+    "欣": {
+      "pinyin": "xīn",
+      "russian": "синь",
+      "meaning": "радость"
+    },
+    "欧": {
+      "pinyin": "ōu",
+      "russian": "оу",
+      "meaning": "китайская фамилия Оу"
+    },
+    "武": {
+      "pinyin": "wǔ",
+      "russian": "у",
+      "meaning": "воинский, доблестный"
+    },
+    "比": {
+      "pinyin": "bǐ",
+      "russian": "би",
+      "meaning": "сравнивать; фонетический знак «би»"
+    },
+    "江": {
+      "pinyin": "jiāng",
+      "russian": "цзян",
+      "meaning": "река; китайская фамилия Цзян"
+    },
+    "沃": {
+      "pinyin": "wò",
+      "russian": "во",
+      "meaning": "плодородный"
+    },
+    "沙": {
+      "pinyin": "shā",
+      "russian": "ша",
+      "meaning": "песок; китайская фамилия Ша"
+    },
+    "治": {
+      "pinyin": "zhì",
+      "russian": "чжы",
+      "meaning": "управлять, упорядочивать"
+    },
+    "法": {
+      "pinyin": "fǎ",
+      "russian": "фа",
+      "meaning": "метод, правило"
+    },
+    "波": {
+      "pinyin": "bō",
+      "russian": "бо",
+      "meaning": "волна"
+    },
+    "泰": {
+      "pinyin": "tài",
+      "russian": "тай",
+      "meaning": "мирный, благополучный"
+    },
+    "泽": {
+      "pinyin": "zé",
+      "russian": "цзэ",
+      "meaning": "благодеяние, влага"
+    },
+    "洛": {
+      "pinyin": "luò",
+      "russian": "ло",
+      "meaning": "река Ло; фонетический знак «ло»"
+    },
+    "浩": {
+      "pinyin": "hào",
+      "russian": "хао",
+      "meaning": "обширный, величественный"
+    },
+    "涵": {
+      "pinyin": "hán",
+      "russian": "хань",
+      "meaning": "глубина, внутреннее богатство"
+    },
+    "清": {
+      "pinyin": "qīng",
+      "russian": "цин",
+      "meaning": "чистый, ясный"
+    },
+    "温": {
+      "pinyin": "wēn",
+      "russian": "вэнь",
+      "meaning": "тепло, мягкость"
+    },
+    "烈": {
+      "pinyin": "liè",
+      "russian": "ле",
+      "meaning": "яркий, сильный"
+    },
+    "热": {
+      "pinyin": "rè",
+      "russian": "жэ",
+      "meaning": "тепло"
+    },
+    "然": {
+      "pinyin": "rán",
+      "russian": "жань",
+      "meaning": "естественный, верный"
+    },
+    "爱": {
+      "pinyin": "ài",
+      "russian": "ай",
+      "meaning": "любовь"
+    },
+    "特": {
+      "pinyin": "tè",
+      "russian": "тэ",
+      "meaning": "особенный"
+    },
+    "王": {
+      "pinyin": "wáng",
+      "russian": "ван",
+      "meaning": "правитель; китайская фамилия Ван"
+    },
+    "玛": {
+      "pinyin": "mǎ",
+      "russian": "ма",
+      "meaning": "агат, драгоценный камень"
+    },
+    "琪": {
+      "pinyin": "qí",
+      "russian": "ци",
+      "meaning": "драгоценный нефрит"
+    },
+    "琳": {
+      "pinyin": "lín",
+      "russian": "линь",
+      "meaning": "прекрасный нефрит"
+    },
+    "瑞": {
+      "pinyin": "ruì",
+      "russian": "жуй",
+      "meaning": "благоприятный знак"
+    },
+    "瑶": {
+      "pinyin": "yáo",
+      "russian": "яо",
+      "meaning": "прекрасный нефрит"
+    },
+    "瓦": {
+      "pinyin": "wǎ",
+      "russian": "ва",
+      "meaning": "черепица; фонетический знак «ва»"
+    },
+    "白": {
+      "pinyin": "bái",
+      "russian": "бай",
+      "meaning": "белый, чистый; китайская фамилия Бай"
+    },
+    "皮": {
+      "pinyin": "pí",
+      "russian": "пи",
+      "meaning": "фонетический знак «пи»"
+    },
+    "盖": {
+      "pinyin": "gài",
+      "russian": "гай",
+      "meaning": "покрывать; фонетический знак «гай»"
+    },
+    "睿": {
+      "pinyin": "ruì",
+      "russian": "жуй",
+      "meaning": "мудрость, проницательность"
+    },
+    "知": {
+      "pinyin": "zhī",
+      "russian": "чжы",
+      "meaning": "знание, понимание"
+    },
+    "祖": {
+      "pinyin": "zǔ",
+      "russian": "цзу",
+      "meaning": "предок"
+    },
+    "福": {
+      "pinyin": "fú",
+      "russian": "фу",
+      "meaning": "благополучие"
+    },
+    "科": {
+      "pinyin": "kē",
+      "russian": "кэ",
+      "meaning": "область знания"
+    },
+    "秦": {
+      "pinyin": "qín",
+      "russian": "цинь",
+      "meaning": "китайская фамилия Цинь"
+    },
+    "穆": {
+      "pinyin": "mù",
+      "russian": "му",
+      "meaning": "почтительный, гармоничный"
+    },
+    "米": {
+      "pinyin": "mǐ",
+      "russian": "ми",
+      "meaning": "рис"
+    },
+    "索": {
+      "pinyin": "suǒ",
+      "russian": "со",
+      "meaning": "искать"
+    },
+    "约": {
+      "pinyin": "yuē",
+      "russian": "юэ",
+      "meaning": "договор, обещание"
+    },
+    "纳": {
+      "pinyin": "nà",
+      "russian": "на",
+      "meaning": "принимать, вмещать"
+    },
+    "绍": {
+      "pinyin": "shào",
+      "russian": "шао",
+      "meaning": "продолжать, наследовать"
+    },
+    "维": {
+      "pinyin": "wéi",
+      "russian": "вэй",
+      "meaning": "сохранять, поддерживать"
+    },
+    "罕": {
+      "pinyin": "hǎn",
+      "russian": "хань",
+      "meaning": "редкий"
+    },
+    "罗": {
+      "pinyin": "luó",
+      "russian": "ло",
+      "meaning": "собирать; китайская фамилия Ло"
+    },
+    "翰": {
+      "pinyin": "hàn",
+      "russian": "хань",
+      "meaning": "письменность, кисть"
+    },
+    "耶": {
+      "pinyin": "yé",
+      "russian": "е",
+      "meaning": "фонетический знак «е»"
+    },
+    "肖": {
+      "pinyin": "xiào",
+      "russian": "сяо",
+      "meaning": "походить; фамилия Сяо"
+    },
+    "胡": {
+      "pinyin": "hú",
+      "russian": "ху",
+      "meaning": "китайская фамилия Ху"
+    },
+    "舍": {
+      "pinyin": "shě",
+      "russian": "шэ",
+      "meaning": "дом, жилище"
+    },
+    "舒": {
+      "pinyin": "shū",
+      "russian": "шу",
+      "meaning": "спокойный, свободный"
+    },
+    "艾": {
+      "pinyin": "ài",
+      "russian": "ай",
+      "meaning": "полынь; китайская фамилия Ай"
+    },
+    "苏": {
+      "pinyin": "sū",
+      "russian": "су",
+      "meaning": "пробуждение; китайская фамилия Су"
+    },
+    "若": {
+      "pinyin": "ruò",
+      "russian": "жо",
+      "meaning": "подобный, словно"
+    },
+    "茨": {
+      "pinyin": "cí",
+      "russian": "цы",
+      "meaning": "фонетический знак «цы»"
+    },
+    "莉": {
+      "pinyin": "lì",
+      "russian": "ли",
+      "meaning": "жасмин"
+    },
+    "莎": {
+      "pinyin": "shā",
+      "russian": "ша",
+      "meaning": "иероглиф для передачи звука «ша» в именах"
+    },
+    "莫": {
+      "pinyin": "mò",
+      "russian": "мо",
+      "meaning": "китайская фамилия Мо; фонетический знак «мо»"
+    },
+    "莱": {
+      "pinyin": "lái",
+      "russian": "лай",
+      "meaning": "фонетический знак «лай»"
+    },
+    "莲": {
+      "pinyin": "lián",
+      "russian": "лянь",
+      "meaning": "лотос"
+    },
+    "菲": {
+      "pinyin": "fēi",
+      "russian": "фэй",
+      "meaning": "аромат растений"
+    },
+    "萨": {
+      "pinyin": "sà",
+      "russian": "са",
+      "meaning": "фонетический знак «са»"
+    },
+    "蒂": {
+      "pinyin": "dì",
+      "russian": "ди",
+      "meaning": "основание цветка"
+    },
+    "蒙": {
+      "pinyin": "méng",
+      "russian": "мэн",
+      "meaning": "китайская фамилия Мэн; фонетический знак «мэн»"
+    },
+    "蕾": {
+      "pinyin": "lěi",
+      "russian": "лэй",
+      "meaning": "бутон"
+    },
+    "裴": {
+      "pinyin": "péi",
+      "russian": "пэй",
+      "meaning": "китайская фамилия Пэй"
+    },
+    "西": {
+      "pinyin": "xī",
+      "russian": "си",
+      "meaning": "запад"
+    },
+    "詹": {
+      "pinyin": "zhān",
+      "russian": "чжань",
+      "meaning": "китайская фамилия Чжань"
+    },
+    "许": {
+      "pinyin": "xǔ",
+      "russian": "сюй",
+      "meaning": "китайская фамилия Сюй"
+    },
+    "诗": {
+      "pinyin": "shī",
+      "russian": "шы",
+      "meaning": "поэзия"
+    },
+    "语": {
+      "pinyin": "yǔ",
+      "russian": "юй",
+      "meaning": "речь, язык"
+    },
+    "诺": {
+      "pinyin": "nuò",
+      "russian": "но",
+      "meaning": "обещание"
+    },
+    "谢": {
+      "pinyin": "xiè",
+      "russian": "се",
+      "meaning": "благодарить; китайская фамилия Се"
+    },
+    "贝": {
+      "pinyin": "bèi",
+      "russian": "бэй",
+      "meaning": "раковина, драгоценность"
+    },
+    "费": {
+      "pinyin": "fèi",
+      "russian": "фэй",
+      "meaning": "китайская фамилия Фэй"
+    },
+    "贾": {
+      "pinyin": "jiǎ",
+      "russian": "цзя",
+      "meaning": "китайская фамилия Цзя"
+    },
+    "赫": {
+      "pinyin": "hè",
+      "russian": "хэ",
+      "meaning": "сияющий, прославленный"
+    },
+    "轩": {
+      "pinyin": "xuān",
+      "russian": "сюань",
+      "meaning": "высокий павильон; достоинство"
+    },
+    "达": {
+      "pinyin": "dá",
+      "russian": "да",
+      "meaning": "достигать, понимать"
+    },
+    "迈": {
+      "pinyin": "mài",
+      "russian": "май",
+      "meaning": "двигаться вперёд"
+    },
+    "远": {
+      "pinyin": "yuǎn",
+      "russian": "юань",
+      "meaning": "даль, устремление вперёд"
+    },
+    "迪": {
+      "pinyin": "dí",
+      "russian": "ди",
+      "meaning": "вести, направлять"
+    },
+    "逊": {
+      "pinyin": "xùn",
+      "russian": "сюнь",
+      "meaning": "скромность, уступчивость"
+    },
+    "里": {
+      "pinyin": "lǐ",
+      "russian": "ли",
+      "meaning": "расстояние ли; внутри"
+    },
+    "阿": {
+      "pinyin": "ā",
+      "russian": "а",
+      "meaning": "традиционный префикс имени; передача звука «а»"
+    },
+    "陈": {
+      "pinyin": "chén",
+      "russian": "чэнь",
+      "meaning": "китайская фамилия Чэнь"
+    },
+    "雅": {
+      "pinyin": "yǎ",
+      "russian": "я",
+      "meaning": "изящество, благородство"
+    },
+    "雷": {
+      "pinyin": "léi",
+      "russian": "лэй",
+      "meaning": "гром; китайская фамилия Лэй"
+    },
+    "霍": {
+      "pinyin": "huò",
+      "russian": "хо",
+      "meaning": "китайская фамилия Хо"
+    },
+    "露": {
+      "pinyin": "lù",
+      "russian": "лу",
+      "meaning": "роса"
+    },
+    "韦": {
+      "pinyin": "wéi",
+      "russian": "вэй",
+      "meaning": "китайская фамилия Вэй"
+    },
+    "马": {
+      "pinyin": "mǎ",
+      "russian": "ма",
+      "meaning": "лошадь; китайская фамилия Ма"
+    },
+    "高": {
+      "pinyin": "gāo",
+      "russian": "гао",
+      "meaning": "высокий; китайская фамилия Гао"
+    },
+    "鲁": {
+      "pinyin": "lǔ",
+      "russian": "лу",
+      "meaning": "китайская фамилия Лу; историческое царство Лу"
+    },
+    "默": {
+      "pinyin": "mò",
+      "russian": "мо",
+      "meaning": "молчаливый, спокойный"
+    },
+    "齐": {
+      "pinyin": "qí",
+      "russian": "ци",
+      "meaning": "согласие, порядок"
+    },
+    "济": {
+      "pinyin": "jì",
+      "russian": "цзи",
+      "meaning": "помогать, приносить пользу"
+    },
+    "志": {
+      "pinyin": "zhì",
+      "russian": "чжи",
+      "meaning": "стремление, решимость"
+    },
+    "强": {
+      "pinyin": "qiáng",
+      "russian": "цян",
+      "meaning": "сильный, крепкий"
+    },
+    "勇": {
+      "pinyin": "yǒng",
+      "russian": "юн",
+      "meaning": "смелость, отвага"
+    },
+    "毅": {
+      "pinyin": "yì",
+      "russian": "и",
+      "meaning": "стойкость, решительность"
+    },
+    "智": {
+      "pinyin": "zhì",
+      "russian": "чжи",
+      "meaning": "мудрость, ум"
+    },
+    "慧": {
+      "pinyin": "huì",
+      "russian": "хуэй",
+      "meaning": "мудрость, проницательность"
+    }
+  },
+  "cyrillic": {
+    "а": "a",
+    "б": "b",
+    "в": "v",
+    "г": "g",
+    "д": "d",
+    "е": "e",
+    "ё": "e",
+    "ж": "zh",
+    "з": "z",
+    "и": "i",
+    "й": "y",
+    "к": "k",
+    "л": "l",
+    "м": "m",
+    "н": "n",
+    "о": "o",
+    "п": "p",
+    "р": "r",
+    "с": "s",
+    "т": "t",
+    "у": "u",
+    "ф": "f",
+    "х": "kh",
+    "ц": "ts",
+    "ч": "ch",
+    "ш": "sh",
+    "щ": "sh",
+    "ъ": "",
+    "ы": "y",
+    "ь": "",
+    "э": "e",
+    "ю": "yu",
+    "я": "ya",
+    "ғ": "gh",
+    "қ": "q",
+    "ҳ": "h",
+    "ҷ": "j",
+    "ӯ": "u",
+    "ӣ": "i",
+    "ў": "u",
+    "ң": "ng",
+    "ә": "a",
+    "ө": "o",
+    "ү": "u",
+    "һ": "h",
+    "ұ": "u",
+    "і": "i",
+    "ґ": "g",
+    "ї": "yi",
+    "є": "ye"
+  },
+  "syllables": {
+    "a": "阿",
+    "b": "布",
+    "c": "克",
+    "d": "德",
+    "e": "埃",
+    "f": "夫",
+    "g": "格",
+    "h": "赫",
+    "i": "伊",
+    "j": "吉",
+    "k": "克",
+    "l": "尔",
+    "m": "姆",
+    "n": "恩",
+    "o": "奥",
+    "p": "普",
+    "q": "克",
+    "r": "尔",
+    "s": "斯",
+    "t": "特",
+    "u": "乌",
+    "v": "维",
+    "w": "维",
+    "x": "克斯",
+    "y": "伊",
+    "z": "兹",
+    "sh": "什",
+    "ch": "奇",
+    "zh": "日",
+    "kh": "赫",
+    "gh": "格",
+    "ts": "茨",
+    "th": "斯",
+    "ph": "夫",
+    "ng": "恩",
+    "sch": "什",
+    "shch": "什",
+    "shah": "沙赫",
+    "ov": "奥夫",
+    "ev": "耶夫",
+    "ova": "奥娃",
+    "eva": "耶娃",
+    "ovich": "奥维奇",
+    "evich": "耶维奇",
+    "off": "奥夫",
+    "ski": "斯基",
+    "sky": "斯基",
+    "ba": "巴",
+    "be": "贝",
+    "bi": "比",
+    "bo": "博",
+    "bu": "布",
+    "va": "瓦",
+    "ve": "韦",
+    "vi": "维",
+    "vo": "沃",
+    "vu": "武",
+    "ga": "加",
+    "ge": "格",
+    "gi": "吉",
+    "go": "戈",
+    "gu": "古",
+    "da": "达",
+    "de": "德",
+    "di": "迪",
+    "do": "多",
+    "du": "杜",
+    "ja": "贾",
+    "je": "杰",
+    "ji": "吉",
+    "jo": "乔",
+    "ju": "朱",
+    "za": "扎",
+    "ze": "泽",
+    "zi": "齐",
+    "zo": "佐",
+    "zu": "祖",
+    "ka": "卡",
+    "ke": "克",
+    "ki": "基",
+    "ko": "科",
+    "ku": "库",
+    "la": "拉",
+    "le": "列",
+    "li": "利",
+    "lo": "洛",
+    "lu": "卢",
+    "ma": "马",
+    "me": "梅",
+    "mi": "米",
+    "mo": "莫",
+    "mu": "穆",
+    "na": "娜",
+    "ne": "内",
+    "ni": "尼",
+    "no": "诺",
+    "nu": "努",
+    "pa": "帕",
+    "pe": "佩",
+    "pi": "皮",
+    "po": "波",
+    "pu": "普",
+    "ra": "拉",
+    "re": "雷",
+    "ri": "里",
+    "ro": "罗",
+    "ru": "鲁",
+    "sa": "萨",
+    "se": "谢",
+    "si": "西",
+    "so": "索",
+    "su": "苏",
+    "ta": "塔",
+    "te": "特",
+    "ti": "蒂",
+    "to": "托",
+    "tu": "图",
+    "fa": "法",
+    "fe": "费",
+    "fi": "菲",
+    "fo": "福",
+    "fu": "富",
+    "ha": "哈",
+    "he": "赫",
+    "hi": "希",
+    "ho": "霍",
+    "hu": "胡",
+    "cha": "恰",
+    "che": "切",
+    "chi": "奇",
+    "cho": "乔",
+    "chu": "楚",
+    "sha": "沙",
+    "she": "舍",
+    "shi": "希",
+    "sho": "绍",
+    "shu": "舒",
+    "zha": "扎",
+    "zhe": "热",
+    "zhi": "吉",
+    "zho": "佐",
+    "zhu": "朱",
+    "ya": "亚",
+    "ye": "耶",
+    "yo": "约",
+    "yu": "尤",
+    "ai": "艾",
+    "ay": "艾",
+    "ei": "埃",
+    "ey": "埃",
+    "au": "奥",
+    "ou": "欧",
+    "oy": "奥伊",
+    "oi": "奥伊",
+    "an": "安",
+    "en": "恩",
+    "in": "因",
+    "on": "昂",
+    "un": "温",
+    "jan": "詹",
+    "jon": "乔恩",
+    "bek": "别克",
+    "lim": "利姆"
+  },
+  "surnames": {
+    "a": "安",
+    "b": "白",
+    "c": "陈",
+    "d": "杜",
+    "e": "艾",
+    "f": "方",
+    "g": "高",
+    "h": "何",
+    "i": "伊",
+    "j": "江",
+    "k": "康",
+    "l": "林",
+    "m": "马",
+    "n": "宁",
+    "o": "欧",
+    "p": "裴",
+    "q": "秦",
+    "r": "鲁",
+    "s": "苏",
+    "t": "唐",
+    "u": "吴",
+    "v": "王",
+    "w": "许",
+    "x": "许",
+    "y": "杨",
+    "z": "张"
+  },
+  "given_names": {
+    "male": [
+      "思朗",
+      "明远",
+      "浩然",
+      "子轩",
+      "文博",
+      "景明",
+      "宇泽",
+      "睿文",
+      "俊杰",
+      "修远",
+      "志强",
+      "勇毅",
+      "智明"
+    ],
+    "female": [
+      "雅宁",
+      "若涵",
+      "语清",
+      "婉宁",
+      "欣悦",
+      "瑶诗",
+      "诗晴",
+      "嘉欣",
+      "雅琪",
+      "清妍",
+      "慧宁"
+    ],
+    "neutral": [
+      "思安",
+      "知远",
+      "清和",
+      "云舒",
+      "嘉宁",
+      "文清",
+      "若安",
+      "知乐",
+      "景云",
+      "瑞恩",
+      "明智",
+      "志安"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Unicode Unihan — чтения и словарные значения",
+      "url": "https://www.unicode.org/reports/tr38/"
+    },
+    {
+      "title": "Синьхуа — пример написания имени Руслан (鲁斯兰)",
+      "url": "https://www.news.cn/politics/20251218/19e40365ab224a2d8f8056b0d54e95cc/c.html"
+    },
+    {
+      "title": "МИД КНР — имя Shavkat / Шавкат (沙夫卡特)",
+      "url": "https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677052/1206x0_677054/"
+    },
+    {
+      "title": "Употребление Jamshed / Ҷамшед (贾姆谢德)",
+      "url": "https://audit.yn.gov.cn/html/2026/shenjiyaowen_0831/2016894.html"
+    }
+  ]
+}

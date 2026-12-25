@@ -1,0 +1,1 @@
+const s=new Map;function a(e){return e?s.get(e)||`/chinese/hsk1/${e}.webp`:""}function n(e,r=320){if(!e)return"";if(e.startsWith("/"))return e;try{const t=new URL(e);if(t.hostname.endsWith("unsplash.com")&&!t.searchParams.has("w"))return t.searchParams.set("w",String(r)),t.searchParams.set("fit","crop"),t.toString()}catch{return e}return e}export{a as l,n as s};

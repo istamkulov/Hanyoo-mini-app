@@ -1,0 +1,1129 @@
+{
+  "version": 1,
+  "standards": [
+    {
+      "code": "2.0",
+      "title": "HSK 2.0",
+      "checked_at": "2026-11-30",
+      "levels": [
+        {
+          "code": "1",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 15,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_judge"
+                },
+                {
+                  "count": 5,
+                  "type": "image_choice"
+                },
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "dialogue_choice"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 3
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 17,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_judge"
+                },
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "sentence_match"
+                },
+                {
+                  "count": 5,
+                  "type": "cloze"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 120,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 200,
+          "registration_minutes": 5,
+          "written_minutes": 35,
+          "question_count": 40,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK1.pdf",
+          "targets": 30
+        },
+        {
+          "code": "2",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 25,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "image_judge"
+                },
+                {
+                  "count": 10,
+                  "type": "image_match"
+                },
+                {
+                  "count": 10,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 5,
+                  "type": "dialogue_choice"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 3
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 22,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "cloze"
+                },
+                {
+                  "count": 5,
+                  "type": "judge"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_match"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 120,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 200,
+          "registration_minutes": 5,
+          "written_minutes": 50,
+          "question_count": 60,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK2.pdf",
+          "targets": 30
+        },
+        {
+          "code": "3",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 35,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "image_match"
+                },
+                {
+                  "count": 10,
+                  "type": "judge"
+                },
+                {
+                  "count": 10,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 10,
+                  "type": "dialogue_choice"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "sentence_match"
+                },
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 15,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "order"
+                },
+                {
+                  "count": 5,
+                  "type": "character"
+                }
+              ],
+              "repeats": 2,
+              "transfer_minutes": 0,
+              "part_weights": [
+                60,
+                40
+              ]
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 85,
+          "question_count": 80,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK3.pdf",
+          "targets": 40
+        },
+        {
+          "code": "4",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "judge"
+                },
+                {
+                  "count": 15,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 20,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 40,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "order"
+                },
+                {
+                  "count": 20,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 25,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "order"
+                },
+                {
+                  "count": 5,
+                  "type": "image_sentence"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0,
+              "part_weights": [
+                60,
+                40
+              ]
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 100,
+          "question_count": 100,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK4.pdf",
+          "targets": 40
+        },
+        {
+          "code": "5",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 20,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 25,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 45,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 15,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "passage_choice"
+                },
+                {
+                  "count": 20,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 40,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 8,
+                  "type": "order"
+                },
+                {
+                  "count": 2,
+                  "type": "essay"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0,
+              "part_weights": [
+                40,
+                60
+              ]
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 120,
+          "question_count": 100,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK5.pdf",
+          "targets": 50
+        },
+        {
+          "code": "6",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 35,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 15,
+                  "type": "statement_choice"
+                },
+                {
+                  "count": 15,
+                  "type": "interview_choice"
+                },
+                {
+                  "count": 20,
+                  "type": "lecture_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 50,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "grammar_error"
+                },
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_insert"
+                },
+                {
+                  "count": 20,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 45,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 1,
+                  "type": "summary"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0,
+              "part_weights": [
+                100
+              ]
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 135,
+          "question_count": 101,
+          "source": "https://www.chinesetest.cn/userfiles/file/dagang/HSK6.pdf",
+          "targets": 50
+        }
+      ]
+    },
+    {
+      "code": "3.0",
+      "title": "HSK 3.0",
+      "checked_at": "2026-11-30",
+      "levels": [
+        {
+          "code": "1",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 12,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_choice"
+                },
+                {
+                  "count": 5,
+                  "type": "response_choice"
+                },
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "dialogue_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 3
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 20,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "sentence_match"
+                },
+                {
+                  "count": 5,
+                  "type": "cloze"
+                },
+                {
+                  "count": 5,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 120,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 200,
+          "registration_minutes": 5,
+          "written_minutes": 35,
+          "question_count": 40,
+          "source": "https://www.chinesetest.cn/HSK/1",
+          "targets": 30
+        },
+        {
+          "code": "2",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 17,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_choice"
+                },
+                {
+                  "count": 10,
+                  "type": "image_match"
+                },
+                {
+                  "count": 10,
+                  "type": "dialogue_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 3
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 25,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_match"
+                },
+                {
+                  "count": 5,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_match"
+                },
+                {
+                  "count": 5,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 10,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "radical_completion"
+                },
+                {
+                  "count": 5,
+                  "type": "character"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 55,
+          "question_count": 60,
+          "source": "https://www.chinesetest.cn/HSK/2",
+          "targets": 30
+        },
+        {
+          "code": "3",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 23,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "image_match"
+                },
+                {
+                  "count": 10,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 10,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_match"
+                },
+                {
+                  "count": 10,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 20,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "character"
+                },
+                {
+                  "count": 5,
+                  "type": "image_sentence"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "speaking",
+              "title": "口语 · Устная речь",
+              "minutes": 15,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 8,
+                  "type": "repeat"
+                },
+                {
+                  "count": 5,
+                  "type": "image_speech"
+                },
+                {
+                  "count": 2,
+                  "type": "opinion"
+                }
+              ],
+              "preparation_minutes": 6,
+              "separate_report": true,
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 78,
+          "question_count": 85,
+          "source": "https://www.chinesetest.cn/HSK/3",
+          "targets": 40
+        },
+        {
+          "code": "4",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 20,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 14,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 18,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 15,
+                  "type": "passage_choice"
+                },
+                {
+                  "count": 7,
+                  "type": "sentence_insert"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 25,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 5,
+                  "type": "image_sentence"
+                },
+                {
+                  "count": 1,
+                  "type": "essay"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "speaking",
+              "title": "口语 · Устная речь",
+              "minutes": 20,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 2,
+                  "type": "repeat"
+                },
+                {
+                  "count": 1,
+                  "type": "image_speech"
+                },
+                {
+                  "count": 2,
+                  "type": "opinion"
+                }
+              ],
+              "preparation_minutes": 10,
+              "separate_report": true,
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": 180,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 80,
+          "question_count": 75,
+          "source": "https://www.chinesetest.cn/HSK/4",
+          "targets": 40
+        },
+        {
+          "code": "5",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 25,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 19,
+                  "type": "dialogue_choice"
+                },
+                {
+                  "count": 16,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 35,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_insert"
+                },
+                {
+                  "count": 15,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 40,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 1,
+                  "type": "image_story"
+                },
+                {
+                  "count": 1,
+                  "type": "essay"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "speaking",
+              "title": "口语 · Устная речь",
+              "minutes": 23,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 2,
+                  "type": "repeat"
+                },
+                {
+                  "count": 1,
+                  "type": "image_speech"
+                },
+                {
+                  "count": 2,
+                  "type": "opinion"
+                }
+              ],
+              "preparation_minutes": 10,
+              "separate_report": true,
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": null,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 105,
+          "question_count": 77,
+          "source": "https://www.chinesetest.cn/HSK/5",
+          "targets": 50
+        },
+        {
+          "code": "6",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 30,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 8,
+                  "type": "statement_choice"
+                },
+                {
+                  "count": 20,
+                  "type": "interview_choice"
+                },
+                {
+                  "count": 12,
+                  "type": "lecture_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 5
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 40,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "cloze"
+                },
+                {
+                  "count": 10,
+                  "type": "sentence_insert"
+                },
+                {
+                  "count": 20,
+                  "type": "passage_choice"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 45,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 1,
+                  "type": "notice"
+                },
+                {
+                  "count": 1,
+                  "type": "argument_essay"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "speaking",
+              "title": "口语 · Устная речь",
+              "minutes": 23,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 2,
+                  "type": "repeat"
+                },
+                {
+                  "count": 1,
+                  "type": "image_speech"
+                },
+                {
+                  "count": 2,
+                  "type": "opinion"
+                }
+              ],
+              "preparation_minutes": 10,
+              "separate_report": true,
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": null,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 300,
+          "registration_minutes": 5,
+          "written_minutes": 120,
+          "question_count": 87,
+          "source": "https://www.chinesetest.cn/HSK/6",
+          "targets": 50
+        },
+        {
+          "code": "7-9",
+          "sections": [
+            {
+              "key": "listening",
+              "title": "听力 · Аудирование",
+              "minutes": 33,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 10,
+                  "type": "lecture_choice"
+                },
+                {
+                  "count": 9,
+                  "type": "interview_choice"
+                },
+                {
+                  "count": 3,
+                  "type": "short_answer"
+                },
+                {
+                  "count": 15,
+                  "type": "lecture_choice"
+                },
+                {
+                  "count": 3,
+                  "type": "short_answer"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "reading",
+              "title": "阅读 · Чтение",
+              "minutes": 50,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 21,
+                  "type": "passage_choice"
+                },
+                {
+                  "count": 5,
+                  "type": "sentence_insert"
+                },
+                {
+                  "count": 14,
+                  "type": "short_answer"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "writing",
+              "title": "书写 · Письмо",
+              "minutes": 55,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 1,
+                  "type": "chart_essay"
+                },
+                {
+                  "count": 1,
+                  "type": "argument_essay"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "translation",
+              "title": "翻译 · Перевод",
+              "minutes": 42,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 2,
+                  "type": "written_translation"
+                },
+                {
+                  "count": 2,
+                  "type": "oral_translation"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            },
+            {
+              "key": "speaking",
+              "title": "口语 · Устная речь",
+              "minutes": 20,
+              "maximum": 100,
+              "parts": [
+                {
+                  "count": 1,
+                  "type": "retell"
+                },
+                {
+                  "count": 3,
+                  "type": "opinion"
+                },
+                {
+                  "count": 1,
+                  "type": "debate"
+                }
+              ],
+              "repeats": 1,
+              "transfer_minutes": 0
+            }
+          ],
+          "official_written_pass": null,
+          "internal_pass_ratio": 0.6,
+          "official_written_maximum": 500,
+          "registration_minutes": 0,
+          "written_minutes": 200,
+          "question_count": 91,
+          "source": "https://www.chinesetest.cn/HSK/7-9",
+          "targets": 20,
+          "irt_notice": "Официальные уровни 7/8/9 определяются IRT-калибровкой. Hanyu Pro не воспроизводит закрытую шкалу и показывает только внутренний ориентир."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Общее время задания не включает 5 минут заполнения личных данных.",
+    "Часть переноса ответов сохранена отдельно; время относится к бумажной модели.",
+    "HSK 3.0 3–6: устная часть имеет отдельный отчёт. Совместный пробник Hanyu Pro последовательно объединяет две части без официальной регистрационной паузы.",
+    "Баллы — учебная нормализация по разделам; это не закрытая официальная эквивалентная или IRT-шкала.",
+    "Для HSK 3.0 5/6 и 7–9 общий критерий 60% — внутренний критерий Hanyu Pro, не официальный порог."
+  ],
+  "speaking_source": "https://www.prcba.com/wp-content/uploads/2025/12/HSK%E5%8F%A3%E8%AF%AD3-6%E7%BA%A7%E6%A0%B7%E5%8D%B7.pdf",
+  "self_assessment_source": "https://www.chinesetest.cn/userfiles/file/HSK-pingfen.pdf"
+}

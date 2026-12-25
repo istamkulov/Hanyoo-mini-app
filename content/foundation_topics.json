@@ -1,0 +1,2329 @@
+{
+  "schema": 1,
+  "topics": [
+    {
+      "id": "basics-syllable",
+      "section": "basics",
+      "title": "Как устроен китайский слог",
+      "explanation": "Слог состоит из инициали, финали и тона; инициаль может отсутствовать. Пиньинь — запись произношения, а не перевод. Границы слов не всегда совпадают с границами иероглифов.",
+      "examples": [
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "translation": "мама"
+        },
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "translation": "ты"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "translation": "любить"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "translation": "друг"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-tone-meaning",
+      "section": "basics",
+      "title": "Тон различает значения",
+      "explanation": "Четыре основных тона и нейтральный тон относятся к слогу. Не заменяйте тон русским ударением. Третий тон в обычной речи часто звучит низко без полного подъёма.",
+      "examples": [
+        {
+          "hanzi": "妈",
+          "pinyin": "mā",
+          "translation": "мама"
+        },
+        {
+          "hanzi": "麻",
+          "pinyin": "má",
+          "translation": "конопля"
+        },
+        {
+          "hanzi": "马",
+          "pinyin": "mǎ",
+          "translation": "лошадь"
+        },
+        {
+          "hanzi": "骂",
+          "pinyin": "mà",
+          "translation": "ругать"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-sandhi",
+      "section": "basics",
+      "title": "Словарный тон и звучание в речи",
+      "explanation": "Перед другим третьим тоном первый из двух произносится близко ко второму. В словарях оба могут сохранять третий знак тона. 一 меняется перед ударным слогом, 不 обычно становится bú перед четвёртым тоном. Это изменения звучания, не новые слова.",
+      "examples": [
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "translation": "здравствуйте"
+        },
+        {
+          "hanzi": "很好",
+          "pinyin": "hěn hǎo",
+          "translation": "очень хорошо"
+        },
+        {
+          "hanzi": "不是",
+          "pinyin": "bú shì",
+          "translation": "не являться"
+        },
+        {
+          "hanzi": "一天",
+          "pinyin": "yì tiān",
+          "translation": "один день"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-names",
+      "section": "basics",
+      "title": "Имя, фамилия и обращение",
+      "explanation": "В китайском имени фамилия обычно идёт первой. В вежливом обращении фамилия предшествует должности или титулу. Не используйте 小姐 как универсальное обращение: его уместность зависит от региона.",
+      "examples": [
+        {
+          "hanzi": "我姓王。",
+          "pinyin": "Wǒ xìng Wáng.",
+          "translation": "Моя фамилия Ван."
+        },
+        {
+          "hanzi": "我叫李明。",
+          "pinyin": "Wǒ jiào Lǐ Míng.",
+          "translation": "Меня зовут Ли Мин."
+        },
+        {
+          "hanzi": "王老师，您好。",
+          "pinyin": "Wáng lǎoshī, nín hǎo.",
+          "translation": "Здравствуйте, учитель Ван."
+        },
+        {
+          "hanzi": "请问，您贵姓？",
+          "pinyin": "Qǐngwèn, nín guìxìng?",
+          "translation": "Подскажите, пожалуйста, вашу фамилию."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-register",
+      "section": "basics",
+      "title": "Вежливая просьба без буквального перевода",
+      "explanation": "请 делает просьбу вежливее; 请问 вводит вопрос, 麻烦你 — просьбу о помощи. 谢谢 употребляется естественно, но не заменяет саму просьбу.",
+      "examples": [
+        {
+          "hanzi": "请坐。",
+          "pinyin": "Qǐng zuò.",
+          "translation": "Садитесь, пожалуйста."
+        },
+        {
+          "hanzi": "请问，车站在哪儿？",
+          "pinyin": "Qǐngwèn, chēzhàn zài nǎr?",
+          "translation": "Подскажите, где станция?"
+        },
+        {
+          "hanzi": "麻烦你帮我一下。",
+          "pinyin": "Máfan nǐ bāng wǒ yíxià.",
+          "translation": "Пожалуйста, помоги мне немного."
+        },
+        {
+          "hanzi": "不好意思，我迟到了。",
+          "pinyin": "Bù hǎoyìsi, wǒ chídào le.",
+          "translation": "Извините, я опоздал."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-classroom",
+      "section": "basics",
+      "title": "Как учиться на китайском",
+      "explanation": "Сообщайте, что именно непонятно: значение, звук или написание. 听不懂 означает, что не удаётся понять услышанное; 不知道 — отсутствие знания.",
+      "examples": [
+        {
+          "hanzi": "我听不懂。",
+          "pinyin": "Wǒ tīngbudǒng.",
+          "translation": "Я не понимаю на слух."
+        },
+        {
+          "hanzi": "请再说一遍。",
+          "pinyin": "Qǐng zài shuō yí biàn.",
+          "translation": "Повторите, пожалуйста, ещё раз."
+        },
+        {
+          "hanzi": "这个词是什么意思？",
+          "pinyin": "Zhège cí shì shénme yìsi?",
+          "translation": "Что означает это слово?"
+        },
+        {
+          "hanzi": "这个字怎么写？",
+          "pinyin": "Zhège zì zěnme xiě?",
+          "translation": "Как пишется этот иероглиф?"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-punctuation",
+      "section": "basics",
+      "title": "Пунктуация и перечисления",
+      "explanation": "В китайском используют 。 в конце повествовательной фразы, 、 между элементами перечисления, ？ для вопроса. Запятая не заменяет правило порядка слов.",
+      "examples": [
+        {
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "translation": "Как ты?"
+        },
+        {
+          "hanzi": "我买了苹果、香蕉和梨。",
+          "pinyin": "Wǒ mǎi le píngguǒ, xiāngjiāo hé lí.",
+          "translation": "Я купил яблоки, бананы и груши."
+        },
+        {
+          "hanzi": "太好了！",
+          "pinyin": "Tài hǎo le!",
+          "translation": "Как здорово!"
+        },
+        {
+          "hanzi": "他说：“明天见。”",
+          "pinyin": "Tā shuō: “Míngtiān jiàn.”",
+          "translation": "Он сказал: «До завтра»."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-measure",
+      "section": "basics",
+      "title": "Почему нужен счётный классификатор",
+      "explanation": "Между числом и большинством существительных нужен классификатор. 个 полезен начинающему, но не заменяет все классификаторы. Для книг используют 本, для плоских листов — 张, для чашек содержимого — 杯.",
+      "examples": [
+        {
+          "hanzi": "一本书",
+          "pinyin": "yì běn shū",
+          "translation": "одна книга"
+        },
+        {
+          "hanzi": "两张纸",
+          "pinyin": "liǎng zhāng zhǐ",
+          "translation": "два листа бумаги"
+        },
+        {
+          "hanzi": "三杯茶",
+          "pinyin": "sān bēi chá",
+          "translation": "три чашки чая"
+        },
+        {
+          "hanzi": "一个人",
+          "pinyin": "yí ge rén",
+          "translation": "один человек"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-word-character",
+      "section": "basics",
+      "title": "Иероглиф, слово и составное слово",
+      "explanation": "Иероглиф — единица письма, слово может состоять из одного или нескольких знаков. Не переводите каждую часть составного слова механически: значение целого может отличаться.",
+      "examples": [
+        {
+          "hanzi": "电脑",
+          "pinyin": "diànnǎo",
+          "translation": "компьютер"
+        },
+        {
+          "hanzi": "手机",
+          "pinyin": "shǒujī",
+          "translation": "мобильный телефон"
+        },
+        {
+          "hanzi": "火车",
+          "pinyin": "huǒchē",
+          "translation": "поезд"
+        },
+        {
+          "hanzi": "汉字",
+          "pinyin": "Hànzì",
+          "translation": "китайские иероглифы"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-negation",
+      "section": "basics",
+      "title": "Два основных отрицания",
+      "explanation": "不 обычно отрицает привычку, желание, свойство или будущее действие. 没 / 没有 отрицает наличие и факт совершения. 有 отрицается через 没有, а не 不有.",
+      "examples": [
+        {
+          "hanzi": "我不喝咖啡。",
+          "pinyin": "Wǒ bù hē kāfēi.",
+          "translation": "Я не пью кофе."
+        },
+        {
+          "hanzi": "我没喝咖啡。",
+          "pinyin": "Wǒ méi hē kāfēi.",
+          "translation": "Я не пил кофе."
+        },
+        {
+          "hanzi": "我没有时间。",
+          "pinyin": "Wǒ méiyǒu shíjiān.",
+          "translation": "У меня нет времени."
+        },
+        {
+          "hanzi": "明天我不去。",
+          "pinyin": "Míngtiān wǒ bú qù.",
+          "translation": "Завтра я не пойду."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-repair",
+      "section": "basics",
+      "title": "Как уточнить и переспросить",
+      "explanation": "Правильная коммуникация включает переспрос и проверку понимания. Не притворяйтесь, что поняли: используйте короткий вопрос или повторите ключевую часть.",
+      "examples": [
+        {
+          "hanzi": "你是说今天吗？",
+          "pinyin": "Nǐ shì shuō jīntiān ma?",
+          "translation": "Ты имеешь в виду сегодня?"
+        },
+        {
+          "hanzi": "我说得对吗？",
+          "pinyin": "Wǒ shuō de duì ma?",
+          "translation": "Я правильно говорю?"
+        },
+        {
+          "hanzi": "请说慢一点。",
+          "pinyin": "Qǐng shuō màn yìdiǎn.",
+          "translation": "Говорите, пожалуйста, помедленнее."
+        },
+        {
+          "hanzi": "可以写下来吗？",
+          "pinyin": "Kěyǐ xiě xiàlai ma?",
+          "translation": "Можно это записать?"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "basics-learning",
+      "section": "basics",
+      "title": "Как повторять слово в пяти навыках",
+      "explanation": "Сначала свяжите звучание со значением, затем узнавайте написание, воспроизводите по памяти и применяйте в своей фразе. Повторение через несколько дней полезнее механических повторов подряд.",
+      "examples": [
+        {
+          "hanzi": "我每天练习发音。",
+          "pinyin": "Wǒ měitiān liànxí fāyīn.",
+          "translation": "Я каждый день тренирую произношение."
+        },
+        {
+          "hanzi": "我用这个词造句。",
+          "pinyin": "Wǒ yòng zhège cí zàojù.",
+          "translation": "Я составляю предложение с этим словом."
+        },
+        {
+          "hanzi": "我明天再复习。",
+          "pinyin": "Wǒ míngtiān zài fùxí.",
+          "translation": "Я завтра повторю ещё раз."
+        },
+        {
+          "hanzi": "我记不住这个字。",
+          "pinyin": "Wǒ jìbuzhù zhège zì.",
+          "translation": "Мне не удаётся запомнить этот иероглиф."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-money-units",
+      "section": "numbers",
+      "title": "Деньги: 元、角、分 и разговорные формы",
+      "explanation": "В учебных примерах 1 元 = 10 角 = 100 分. В разговоре 元 часто заменяют на 块, 角 — на 毛. 分 как денежная единица отличается от 分钟 «минута». Примеры цен не являются текущими рыночными ценами.",
+      "examples": [
+        {
+          "hanzi": "一元",
+          "pinyin": "yì yuán",
+          "translation": "1 юань"
+        },
+        {
+          "hanzi": "一角",
+          "pinyin": "yì jiǎo",
+          "translation": "0,10 юаня"
+        },
+        {
+          "hanzi": "一分",
+          "pinyin": "yì fēn",
+          "translation": "0,01 юаня"
+        },
+        {
+          "hanzi": "五块钱",
+          "pinyin": "wǔ kuài qián",
+          "translation": "5 юаней"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Официально",
+          "Разговорно",
+          "Доля юаня"
+        ],
+        "rows": [
+          [
+            "元",
+            "块",
+            "1"
+          ],
+          [
+            "角",
+            "毛",
+            "0,1"
+          ],
+          [
+            "分",
+            "分",
+            "0,01"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "numbers-price-reading",
+      "section": "numbers",
+      "title": "Цены с юанями и цзяо",
+      "explanation": "В чёткой цене называйте единицы. 八块五 обычно означает 8,50 юаня, а не 8,05. Для пяти фэней после целых юаней сохраните 零 и 分.",
+      "examples": [
+        {
+          "hanzi": "八块五毛",
+          "pinyin": "bā kuài wǔ máo",
+          "translation": "8,50 юаня"
+        },
+        {
+          "hanzi": "八块零五分",
+          "pinyin": "bā kuài líng wǔ fēn",
+          "translation": "8,05 юаня"
+        },
+        {
+          "hanzi": "十二元三角",
+          "pinyin": "shí'èr yuán sān jiǎo",
+          "translation": "12,30 юаня"
+        },
+        {
+          "hanzi": "二十五块钱",
+          "pinyin": "èrshíwǔ kuài qián",
+          "translation": "25 юаней"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-shopping",
+      "section": "numbers",
+      "title": "Цена и единица товара",
+      "explanation": "多少 задаёт вопрос о количестве или цене; 吗 после такого вопросительного слова не нужно. 一斤 в материковом Китае — 500 г; 公斤 — килограмм. В других регионах значение 斤 может отличаться.",
+      "examples": [
+        {
+          "hanzi": "苹果多少钱一斤？",
+          "pinyin": "Píngguǒ duōshao qián yì jīn?",
+          "translation": "Сколько стоят яблоки за полкилограмма?"
+        },
+        {
+          "hanzi": "一共多少钱？",
+          "pinyin": "Yígòng duōshao qián?",
+          "translation": "Сколько всего?"
+        },
+        {
+          "hanzi": "我要两公斤。",
+          "pinyin": "Wǒ yào liǎng gōngjīn.",
+          "translation": "Мне нужно два килограмма."
+        },
+        {
+          "hanzi": "一杯茶十块钱。",
+          "pinyin": "Yì bēi chá shí kuài qián.",
+          "translation": "Чашка чая стоит десять юаней."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-payment",
+      "section": "numbers",
+      "title": "Оплата, сдача и чек",
+      "explanation": "付钱 — платить; 找钱 — давать сдачу. Уточняйте способ оплаты. Учебный диалог не гарантирует, что конкретный магазин принимает карту или приложение.",
+      "examples": [
+        {
+          "hanzi": "可以刷卡吗？",
+          "pinyin": "Kěyǐ shuākǎ ma?",
+          "translation": "Можно оплатить картой?"
+        },
+        {
+          "hanzi": "可以付现金吗？",
+          "pinyin": "Kěyǐ fù xiànjīn ma?",
+          "translation": "Можно оплатить наличными?"
+        },
+        {
+          "hanzi": "找您两块钱。",
+          "pinyin": "Zhǎo nín liǎng kuài qián.",
+          "translation": "Ваша сдача — два юаня."
+        },
+        {
+          "hanzi": "请给我小票。",
+          "pinyin": "Qǐng gěi wǒ xiǎopiào.",
+          "translation": "Дайте, пожалуйста, чек."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-telephone",
+      "section": "numbers",
+      "title": "Телефонные номера: цифра за цифрой",
+      "explanation": "Номер не читают как целое число. 一 может произноситься yāo, чтобы лучше отличаться от 七. Ноль читается líng. Примеры коротких последовательностей не являются реальными телефонами.",
+      "examples": [
+        {
+          "hanzi": "一三八",
+          "pinyin": "yāo sān bā",
+          "translation": "цифры 1–3–8"
+        },
+        {
+          "hanzi": "零二一",
+          "pinyin": "líng èr yāo",
+          "translation": "цифры 0–2–1"
+        },
+        {
+          "hanzi": "五六七八",
+          "pinyin": "wǔ liù qī bā",
+          "translation": "цифры 5–6–7–8"
+        },
+        {
+          "hanzi": "你的电话号码是多少？",
+          "pinyin": "Nǐ de diànhuà hàomǎ shì duōshao?",
+          "translation": "Какой у тебя номер телефона?"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-identifiers",
+      "section": "numbers",
+      "title": "Комната, автобус, этаж и порядковый номер",
+      "explanation": "Номер-идентификатор и количество — разные модели. В номере комнаты можно читать цифры по одной. Для порядкового номера нужен 第; для маршрута — 路; для этажа — 楼.",
+      "examples": [
+        {
+          "hanzi": "二零三号房间",
+          "pinyin": "èr líng sān hào fángjiān",
+          "translation": "комната 203"
+        },
+        {
+          "hanzi": "二十路公交车",
+          "pinyin": "èrshí lù gōngjiāochē",
+          "translation": "автобус маршрута 20"
+        },
+        {
+          "hanzi": "第二层",
+          "pinyin": "dì èr céng",
+          "translation": "второй слой или этаж"
+        },
+        {
+          "hanzi": "三楼",
+          "pinyin": "sān lóu",
+          "translation": "третий этаж"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-zero",
+      "section": "numbers",
+      "title": "Пропуски разрядов и один 零",
+      "explanation": "Внутренние нули объединяют в одно 零; конечные нули обычно не произносят. В точных суммах сохраняйте все значимые разряды. 一百二 может разговорно означать 120, но начинающему надёжнее 一百二十.",
+      "examples": [
+        {
+          "hanzi": "一百零五",
+          "pinyin": "yì bǎi líng wǔ",
+          "translation": "105"
+        },
+        {
+          "hanzi": "一千零一",
+          "pinyin": "yì qiān líng yī",
+          "translation": "1001"
+        },
+        {
+          "hanzi": "一千零二十",
+          "pinyin": "yì qiān líng èr shí",
+          "translation": "1020"
+        },
+        {
+          "hanzi": "一万零五",
+          "pinyin": "yí wàn líng wǔ",
+          "translation": "10005"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-ten-thousand",
+      "section": "numbers",
+      "title": "Группировка по 万 и 亿",
+      "explanation": "Сначала разделите число на группы по четыре цифры справа. 万 — десять тысяч, 亿 — сто миллионов. Не переносите русскую группировку по тысячам буквально.",
+      "examples": [
+        {
+          "hanzi": "十万",
+          "pinyin": "shí wàn",
+          "translation": "100000"
+        },
+        {
+          "hanzi": "一百万",
+          "pinyin": "yì bǎi wàn",
+          "translation": "1000000"
+        },
+        {
+          "hanzi": "一千万",
+          "pinyin": "yì qiān wàn",
+          "translation": "10000000"
+        },
+        {
+          "hanzi": "十亿",
+          "pinyin": "shí yì",
+          "translation": "1000000000"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Число",
+          "Китайская группа",
+          "Чтение"
+        ],
+        "rows": [
+          [
+            "10000",
+            "1 万",
+            "一万"
+          ],
+          [
+            "1000000",
+            "100 万",
+            "一百万"
+          ],
+          [
+            "100000000",
+            "1 亿",
+            "一亿"
+          ],
+          [
+            "1000000000",
+            "10 亿",
+            "十亿"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "numbers-decimals",
+      "section": "numbers",
+      "title": "Десятичные числа и отрицательные значения",
+      "explanation": "点 — десятичная точка; цифры после неё читают по отдельности, включая нули. Перед отрицательным числом ставят 负. Температуру часто называют с 度.",
+      "examples": [
+        {
+          "hanzi": "三点一四",
+          "pinyin": "sān diǎn yī sì",
+          "translation": "3,14"
+        },
+        {
+          "hanzi": "零点零五",
+          "pinyin": "líng diǎn líng wǔ",
+          "translation": "0,05"
+        },
+        {
+          "hanzi": "负三",
+          "pinyin": "fù sān",
+          "translation": "−3"
+        },
+        {
+          "hanzi": "零下五度",
+          "pinyin": "língxià wǔ dù",
+          "translation": "пять градусов ниже нуля"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-percent",
+      "section": "numbers",
+      "title": "Проценты, доли и скидки",
+      "explanation": "В 百分之 после 之 идёт количество процентов. В обычной дроби сначала называют знаменатель. 八折 означает оплату 80% исходной цены, то есть скидку 20%.",
+      "examples": [
+        {
+          "hanzi": "百分之二十",
+          "pinyin": "bǎi fēn zhī èrshí",
+          "translation": "20 процентов"
+        },
+        {
+          "hanzi": "四分之一",
+          "pinyin": "sì fēn zhī yī",
+          "translation": "одна четверть"
+        },
+        {
+          "hanzi": "三分之二",
+          "pinyin": "sān fēn zhī èr",
+          "translation": "две трети"
+        },
+        {
+          "hanzi": "八折",
+          "pinyin": "bā zhé",
+          "translation": "80 процентов исходной цены"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-estimates",
+      "section": "numbers",
+      "title": "Приблизительность и диапазоны",
+      "explanation": "大约 или 左右 передают приблизительность. Не используйте их механически вместе. 三四个人 — примерно три-четыре человека, а не 34 человека. От A до B — 从 A 到 B.",
+      "examples": [
+        {
+          "hanzi": "三四个人",
+          "pinyin": "sān sì ge rén",
+          "translation": "три-четыре человека"
+        },
+        {
+          "hanzi": "大约五十元",
+          "pinyin": "dàyuē wǔshí yuán",
+          "translation": "около 50 юаней"
+        },
+        {
+          "hanzi": "十分钟左右",
+          "pinyin": "shí fēnzhōng zuǒyòu",
+          "translation": "около десяти минут"
+        },
+        {
+          "hanzi": "从十到二十",
+          "pinyin": "cóng shí dào èrshí",
+          "translation": "от десяти до двадцати"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-age",
+      "section": "numbers",
+      "title": "Возраст и вопросы о количестве",
+      "explanation": "岁 идёт после числа возраста без 个. 几 часто спрашивает небольшое ожидаемое количество, 多少 не задаёт такого ограничения. Для взрослого уместнее 多大, чем детское 几岁.",
+      "examples": [
+        {
+          "hanzi": "我二十八岁。",
+          "pinyin": "Wǒ èrshíbā suì.",
+          "translation": "Мне 28 лет."
+        },
+        {
+          "hanzi": "您多大年纪？",
+          "pinyin": "Nín duō dà niánjì?",
+          "translation": "Сколько вам лет?"
+        },
+        {
+          "hanzi": "你有几个孩子？",
+          "pinyin": "Nǐ yǒu jǐ ge háizi?",
+          "translation": "Сколько у тебя детей?"
+        },
+        {
+          "hanzi": "这里有多少人？",
+          "pinyin": "Zhèlǐ yǒu duōshao rén?",
+          "translation": "Сколько здесь людей?"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "numbers-formal",
+      "section": "numbers",
+      "title": "Финансовая запись чисел",
+      "explanation": "В документах встречаются специальные более сложные формы, затрудняющие исправление суммы. Это варианты записи, а не другие количества. В обычной переписке используйте стандартные числительные.",
+      "examples": [
+        {
+          "hanzi": "壹",
+          "pinyin": "yī",
+          "translation": "финансовая запись 1"
+        },
+        {
+          "hanzi": "贰",
+          "pinyin": "èr",
+          "translation": "финансовая запись 2"
+        },
+        {
+          "hanzi": "叁",
+          "pinyin": "sān",
+          "translation": "финансовая запись 3"
+        },
+        {
+          "hanzi": "拾",
+          "pinyin": "shí",
+          "translation": "финансовая запись 10"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Обычно",
+          "Финансовая форма"
+        ],
+        "rows": [
+          [
+            "一",
+            "壹"
+          ],
+          [
+            "二",
+            "贰"
+          ],
+          [
+            "三",
+            "叁"
+          ],
+          [
+            "十",
+            "拾"
+          ],
+          [
+            "百",
+            "佰"
+          ],
+          [
+            "千",
+            "仟"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "time-point-duration",
+      "section": "time",
+      "title": "Момент и длительность: 点 и 小时",
+      "explanation": "点 обозначает время на часах, 小时 — продолжительность. Для двух часов на циферблате обычно 两点. 两个小时 — длительность, без привязки к конкретному часу.",
+      "examples": [
+        {
+          "hanzi": "两点",
+          "pinyin": "liǎng diǎn",
+          "translation": "два часа на часах"
+        },
+        {
+          "hanzi": "两个小时",
+          "pinyin": "liǎng ge xiǎoshí",
+          "translation": "длительность два часа"
+        },
+        {
+          "hanzi": "十点上课。",
+          "pinyin": "Shí diǎn shàngkè.",
+          "translation": "Занятие начинается в десять."
+        },
+        {
+          "hanzi": "上课上了两个小时。",
+          "pinyin": "Shàngkè shàng le liǎng ge xiǎoshí.",
+          "translation": "Занимались два часа."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-minutes",
+      "section": "time",
+      "title": "Минуты после часа и 零",
+      "explanation": "После 点 называйте минуты; при 01–09 обычно добавляют 零. Для длительности используйте 分钟. 十点五分 встречается, но 十点零五分 чётче.",
+      "examples": [
+        {
+          "hanzi": "八点零五分",
+          "pinyin": "bā diǎn líng wǔ fēn",
+          "translation": "08:05"
+        },
+        {
+          "hanzi": "十点二十分",
+          "pinyin": "shí diǎn èrshí fēn",
+          "translation": "10:20"
+        },
+        {
+          "hanzi": "十二点四十分",
+          "pinyin": "shí'èr diǎn sìshí fēn",
+          "translation": "12:40"
+        },
+        {
+          "hanzi": "五分钟",
+          "pinyin": "wǔ fēnzhōng",
+          "translation": "продолжительность пять минут"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-half-quarter",
+      "section": "time",
+      "title": "Половина, четверть и без четверти",
+      "explanation": "半 следует после 点 без 分. 一刻 — 15 минут, 三刻 — 45 минут. 差一刻九点 значит «без четверти девять», то есть 08:45. Не переносите русское «половина девятого» как 九点半.",
+      "examples": [
+        {
+          "hanzi": "八点半",
+          "pinyin": "bā diǎn bàn",
+          "translation": "08:30 — половина девятого"
+        },
+        {
+          "hanzi": "八点一刻",
+          "pinyin": "bā diǎn yí kè",
+          "translation": "08:15"
+        },
+        {
+          "hanzi": "八点三刻",
+          "pinyin": "bā diǎn sān kè",
+          "translation": "08:45"
+        },
+        {
+          "hanzi": "差一刻九点",
+          "pinyin": "chà yí kè jiǔ diǎn",
+          "translation": "08:45 — без четверти девять"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-day-periods",
+      "section": "time",
+      "title": "12-часовая и 24-часовая запись",
+      "explanation": "Для бытового времени уточняйте 上午、下午、晚上 перед часом. В расписаниях употребляется 24-часовая запись. 00:00 — 零点; 12:00 — 中午十二点.",
+      "examples": [
+        {
+          "hanzi": "上午九点",
+          "pinyin": "shàngwǔ jiǔ diǎn",
+          "translation": "09:00"
+        },
+        {
+          "hanzi": "下午三点",
+          "pinyin": "xiàwǔ sān diǎn",
+          "translation": "15:00"
+        },
+        {
+          "hanzi": "晚上八点",
+          "pinyin": "wǎnshang bā diǎn",
+          "translation": "20:00"
+        },
+        {
+          "hanzi": "二十三点",
+          "pinyin": "èrshísān diǎn",
+          "translation": "23:00"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-weekdays",
+      "section": "time",
+      "title": "Три системы названий дней недели",
+      "explanation": "星期、周、礼拜 используются с 一–六. Для воскресенья: 星期天、星期日、周日. 星期七 не является обычным названием воскресенья.",
+      "examples": [
+        {
+          "hanzi": "星期一",
+          "pinyin": "xīngqī yī",
+          "translation": "понедельник"
+        },
+        {
+          "hanzi": "周三",
+          "pinyin": "zhōu sān",
+          "translation": "среда"
+        },
+        {
+          "hanzi": "礼拜五",
+          "pinyin": "lǐbài wǔ",
+          "translation": "пятница"
+        },
+        {
+          "hanzi": "星期天",
+          "pinyin": "xīngqī tiān",
+          "translation": "воскресенье"
+        }
+      ],
+      "table": {
+        "columns": [
+          "День",
+          "星期",
+          "周"
+        ],
+        "rows": [
+          [
+            "Пн",
+            "星期一",
+            "周一"
+          ],
+          [
+            "Вт",
+            "星期二",
+            "周二"
+          ],
+          [
+            "Ср",
+            "星期三",
+            "周三"
+          ],
+          [
+            "Чт",
+            "星期四",
+            "周四"
+          ],
+          [
+            "Пт",
+            "星期五",
+            "周五"
+          ],
+          [
+            "Сб",
+            "星期六",
+            "周六"
+          ],
+          [
+            "Вс",
+            "星期天 / 星期日",
+            "周日"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "time-month-duration",
+      "section": "time",
+      "title": "Месяц календаря и число месяцев",
+      "explanation": "二月 — февраль, 两个月 — длительность два месяца. 个 отличает продолжительность от названия месяца. То же различие: 三月 / 三个月.",
+      "examples": [
+        {
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "translation": "февраль"
+        },
+        {
+          "hanzi": "两个月",
+          "pinyin": "liǎng ge yuè",
+          "translation": "два месяца"
+        },
+        {
+          "hanzi": "三月",
+          "pinyin": "sān yuè",
+          "translation": "март"
+        },
+        {
+          "hanzi": "三个月",
+          "pinyin": "sān ge yuè",
+          "translation": "три месяца"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-date-order",
+      "section": "time",
+      "title": "Дата от года к числу",
+      "explanation": "Порядок: 年 → 月 → 日 / 号. Год читается цифрами, число месяца — обычным числительным. 日 чаще встречается на письме, 号 — в разговоре.",
+      "examples": [
+        {
+          "hanzi": "二零二六年",
+          "pinyin": "èr líng èr liù nián",
+          "translation": "2026 год"
+        },
+        {
+          "hanzi": "五月二号",
+          "pinyin": "wǔ yuè èr hào",
+          "translation": "2 мая"
+        },
+        {
+          "hanzi": "十二月三十一日",
+          "pinyin": "shí'èr yuè sānshíyī rì",
+          "translation": "31 декабря"
+        },
+        {
+          "hanzi": "二零二六年十月一日",
+          "pinyin": "èr líng èr liù nián shí yuè yī rì",
+          "translation": "1 октября 2026 года"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-relative",
+      "section": "time",
+      "title": "Относительные дни, недели и месяцы",
+      "explanation": "Перед 天 используйте 前 / 后 после количества: 三天后. Для недели и месяца 上 / 下 ставятся перед единицей. Не путайте 下个月 «следующий месяц» с 一个月后 «через месяц».",
+      "examples": [
+        {
+          "hanzi": "三天后",
+          "pinyin": "sān tiān hòu",
+          "translation": "через три дня"
+        },
+        {
+          "hanzi": "两天前",
+          "pinyin": "liǎng tiān qián",
+          "translation": "два дня назад"
+        },
+        {
+          "hanzi": "下个星期",
+          "pinyin": "xià ge xīngqī",
+          "translation": "на следующей неделе"
+        },
+        {
+          "hanzi": "下个月",
+          "pinyin": "xià ge yuè",
+          "translation": "в следующем месяце"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-until",
+      "section": "time",
+      "title": "С какого до какого времени",
+      "explanation": "从 A 到 B обозначает интервал. 以前 / 以后 привязываются к моменту, а 之前 / 之后 тоже могут относиться к событию. Число + 以来 подчёркивает период с момента отсчёта.",
+      "examples": [
+        {
+          "hanzi": "从九点到五点",
+          "pinyin": "cóng jiǔ diǎn dào wǔ diǎn",
+          "translation": "с девяти до пяти"
+        },
+        {
+          "hanzi": "八点以前",
+          "pinyin": "bā diǎn yǐqián",
+          "translation": "до восьми часов"
+        },
+        {
+          "hanzi": "下课以后",
+          "pinyin": "xiàkè yǐhòu",
+          "translation": "после занятия"
+        },
+        {
+          "hanzi": "星期五之前",
+          "pinyin": "xīngqī wǔ zhīqián",
+          "translation": "до пятницы"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-duration-frequency",
+      "section": "time",
+      "title": "Как долго и как часто",
+      "explanation": "多久 спрашивает длительность; 多久一次 — частоту. 每天 — каждый день. 两天一次 означает один раз в два дня, а 每天两次 — два раза в день.",
+      "examples": [
+        {
+          "hanzi": "你学了多久？",
+          "pinyin": "Nǐ xué le duōjiǔ?",
+          "translation": "Как долго ты учился?"
+        },
+        {
+          "hanzi": "每天两次",
+          "pinyin": "měitiān liǎng cì",
+          "translation": "два раза в день"
+        },
+        {
+          "hanzi": "两天一次",
+          "pinyin": "liǎng tiān yí cì",
+          "translation": "один раз в два дня"
+        },
+        {
+          "hanzi": "一个半小时",
+          "pinyin": "yí ge bàn xiǎoshí",
+          "translation": "полтора часа"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-appointment",
+      "section": "time",
+      "title": "Как договориться о встрече",
+      "explanation": "Сначала обозначьте день, затем часть дня и время. 有空 значит иметь свободное время; 方便 — удобно. Время встречи лучше повторить, чтобы подтвердить понимание.",
+      "examples": [
+        {
+          "hanzi": "你明天有空吗？",
+          "pinyin": "Nǐ míngtiān yǒu kòng ma?",
+          "translation": "У тебя завтра есть свободное время?"
+        },
+        {
+          "hanzi": "下午三点方便吗？",
+          "pinyin": "Xiàwǔ sān diǎn fāngbiàn ma?",
+          "translation": "В три часа дня удобно?"
+        },
+        {
+          "hanzi": "那就星期六见。",
+          "pinyin": "Nà jiù xīngqī liù jiàn.",
+          "translation": "Тогда увидимся в субботу."
+        },
+        {
+          "hanzi": "我们七点半在门口见。",
+          "pinyin": "Wǒmen qī diǎn bàn zài ménkǒu jiàn.",
+          "translation": "Встретимся в 7:30 у входа."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "time-calendar",
+      "section": "time",
+      "title": "Календарь, выходные и праздники",
+      "explanation": "公历 — григорианский календарь, 农历 — традиционный китайский лунно-солнечный. Не переводите 农历 как произвольный григорианский месяц. 春节 не имеет одной постоянной даты в григорианском календаре.",
+      "examples": [
+        {
+          "hanzi": "公历",
+          "pinyin": "gōnglì",
+          "translation": "григорианский календарь"
+        },
+        {
+          "hanzi": "农历",
+          "pinyin": "nónglì",
+          "translation": "традиционный китайский календарь"
+        },
+        {
+          "hanzi": "周末",
+          "pinyin": "zhōumò",
+          "translation": "выходные в конце недели"
+        },
+        {
+          "hanzi": "节假日",
+          "pinyin": "jiéjiàrì",
+          "translation": "праздничные и выходные дни"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-aspiration",
+      "section": "phonetics",
+      "title": "Придыхание: b/p, d/t, g/k",
+      "explanation": "Главное различие этих пар — сила выдоха, а не русская пара звонкий/глухой. Держите ладонь перед ртом: у p, t, k выдох заметнее. Аудио даёт целый слог, не изолированную согласную.",
+      "examples": [
+        {
+          "hanzi": "八",
+          "pinyin": "bā",
+          "translation": "восемь"
+        },
+        {
+          "hanzi": "怕",
+          "pinyin": "pà",
+          "translation": "бояться"
+        },
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "translation": "большой"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "translation": "он"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Слабое придыхание",
+          "Сильное придыхание"
+        ],
+        "rows": [
+          [
+            "b",
+            "p"
+          ],
+          [
+            "d",
+            "t"
+          ],
+          [
+            "g",
+            "k"
+          ],
+          [
+            "j",
+            "q"
+          ],
+          [
+            "zh",
+            "ch"
+          ],
+          [
+            "z",
+            "c"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "phonetics-retroflex",
+      "section": "phonetics",
+      "title": "zh/ch/sh и z/c/s",
+      "explanation": "В zh/ch/sh язык отведён назад; в z/c/s кончик языка ближе к передним зубам. Не добавляйте русское ы как отдельный слог. Сопоставляйте одинаковые тоны, чтобы слышать именно согласную.",
+      "examples": [
+        {
+          "hanzi": "早",
+          "pinyin": "zǎo",
+          "translation": "рано"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "translation": "искать"
+        },
+        {
+          "hanzi": "四",
+          "pinyin": "sì",
+          "translation": "четыре"
+        },
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "translation": "являться"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-jqx",
+      "section": "phonetics",
+      "title": "j/q/x перед i и ü",
+      "explanation": "j и q различаются придыханием; x — щелевой звук. После j/q/x буква u записывает ü, а не обычное u. В словах 居、区、去 сохраняйте округление губ для ü.",
+      "examples": [
+        {
+          "hanzi": "鸡",
+          "pinyin": "jī",
+          "translation": "курица"
+        },
+        {
+          "hanzi": "七",
+          "pinyin": "qī",
+          "translation": "семь"
+        },
+        {
+          "hanzi": "西",
+          "pinyin": "xī",
+          "translation": "запад"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "translation": "идти или ехать"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-u-umlaut",
+      "section": "phonetics",
+      "title": "u и ü: положение губ",
+      "explanation": "Для ü поставьте язык близко к i, затем округлите губы. После n/l точки сохраняются: 女、绿. После j/q/x/y они обычно опущены: 去、鱼. Это правило записи, а не исчезновение звука.",
+      "examples": [
+        {
+          "hanzi": "路",
+          "pinyin": "lù",
+          "translation": "дорога"
+        },
+        {
+          "hanzi": "绿",
+          "pinyin": "lǜ",
+          "translation": "зелёный"
+        },
+        {
+          "hanzi": "女",
+          "pinyin": "nǚ",
+          "translation": "женщина"
+        },
+        {
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "translation": "рыба"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-nasals",
+      "section": "phonetics",
+      "title": "Финали -n и -ng",
+      "explanation": "В -n кончик языка касается области за верхними зубами; в -ng смычка образуется задней частью языка. Не произносите отдельное русское г после -ng.",
+      "examples": [
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "translation": "новый"
+        },
+        {
+          "hanzi": "星",
+          "pinyin": "xīng",
+          "translation": "звезда"
+        },
+        {
+          "hanzi": "金",
+          "pinyin": "jīn",
+          "translation": "золото"
+        },
+        {
+          "hanzi": "京",
+          "pinyin": "jīng",
+          "translation": "столица"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-nl",
+      "section": "phonetics",
+      "title": "n и l, r и русское р",
+      "explanation": "В n воздух идёт через нос, в l — по бокам языка. Китайское r не является раскатистым русским р. Не сводите оба звука к привычной русской артикуляции.",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "translation": "ты"
+        },
+        {
+          "hanzi": "李",
+          "pinyin": "lǐ",
+          "translation": "фамилия Ли"
+        },
+        {
+          "hanzi": "日",
+          "pinyin": "rì",
+          "translation": "день"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "translation": "горячий"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-mark-position",
+      "section": "phonetics",
+      "title": "Куда ставить знак тона",
+      "explanation": "Знак обычно ставят на a, затем на o/e. В iu и ui знак ставится на последней гласной. Над i точка исчезает при добавлении знака. Нейтральный тон обычно пишут без знака.",
+      "examples": [
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "translation": "хороший"
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "translation": "вода"
+        },
+        {
+          "hanzi": "六",
+          "pinyin": "liù",
+          "translation": "шесть"
+        },
+        {
+          "hanzi": "学",
+          "pinyin": "xué",
+          "translation": "учиться"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Финаль",
+          "Пример",
+          "Тон отмечен на"
+        ],
+        "rows": [
+          [
+            "ao",
+            "hǎo",
+            "a"
+          ],
+          [
+            "ui",
+            "shuǐ",
+            "i"
+          ],
+          [
+            "iu",
+            "liù",
+            "u"
+          ],
+          [
+            "üe",
+            "xué",
+            "e"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "phonetics-spelling",
+      "section": "phonetics",
+      "title": "Сокращения iu/ui/un и разделительный апостроф",
+      "explanation": "После инициали iou, uei, uen часто записывают как iu, ui, un. В Xi’an апостроф отделяет второй слог, начинающийся на a, от первого. Сравните 西安 и 先: разное число слогов.",
+      "examples": [
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "translation": "иметь"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "translation": "правильный"
+        },
+        {
+          "hanzi": "西安",
+          "pinyin": "Xī'ān",
+          "translation": "Сиань"
+        },
+        {
+          "hanzi": "先",
+          "pinyin": "xiān",
+          "translation": "сначала"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-neutral",
+      "section": "phonetics",
+      "title": "Нейтральный тон и ритм слова",
+      "explanation": "Нейтральный слог обычно короче и слабее; его высота зависит от предыдущего тона. Не произносите все слоги с одинаковой силой. Региональная степень нейтрализации может отличаться.",
+      "examples": [
+        {
+          "hanzi": "妈妈",
+          "pinyin": "māma",
+          "translation": "мама"
+        },
+        {
+          "hanzi": "朋友",
+          "pinyin": "péngyou",
+          "translation": "друг"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "translation": "имя"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "translation": "что"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "phonetics-third-tone",
+      "section": "phonetics",
+      "title": "Третий тон в разных позициях",
+      "explanation": "В одиночном учебном произнесении третий тон может падать и подниматься. Перед первым, вторым или четвёртым тоном часто слышна низкая часть без полного подъёма. Перед третьим тоном действует изменение первого слога.",
+      "examples": [
+        {
+          "hanzi": "买书",
+          "pinyin": "mǎi shū",
+          "translation": "покупать книгу"
+        },
+        {
+          "hanzi": "买茶",
+          "pinyin": "mǎi chá",
+          "translation": "покупать чай"
+        },
+        {
+          "hanzi": "买票",
+          "pinyin": "mǎi piào",
+          "translation": "покупать билет"
+        },
+        {
+          "hanzi": "买米",
+          "pinyin": "mǎi mǐ",
+          "translation": "покупать рис"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-component",
+      "section": "radicals",
+      "title": "Ключ и компонент — не одно и то же",
+      "explanation": "Компонент — часть графической структуры; ключ — выбранный элемент для словарной индексации. Один иероглиф может иметь несколько компонентов и один словарный ключ. Не всякая часть раскрывает современное значение.",
+      "examples": [
+        {
+          "hanzi": "明",
+          "pinyin": "míng",
+          "translation": "светлый"
+        },
+        {
+          "hanzi": "休",
+          "pinyin": "xiū",
+          "translation": "отдыхать"
+        },
+        {
+          "hanzi": "林",
+          "pinyin": "lín",
+          "translation": "лес"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "translation": "хороший"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-water",
+      "section": "radicals",
+      "title": "水 и боковая форма 氵",
+      "explanation": "Ключ воды часто связан с водой или жидкостями, но не гарантирует перевод. Боковая форма 氵 состоит из трёх черт. Учите значение и чтение целого знака.",
+      "examples": [
+        {
+          "hanzi": "河",
+          "pinyin": "hé",
+          "translation": "река"
+        },
+        {
+          "hanzi": "海",
+          "pinyin": "hǎi",
+          "translation": "море"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "translation": "мыть"
+        },
+        {
+          "hanzi": "湖",
+          "pinyin": "hú",
+          "translation": "озеро"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-person",
+      "section": "radicals",
+      "title": "人 и боковая форма 亻",
+      "explanation": "Человеческий компонент 亻 часто находится слева. Он может помогать узнавать семейство знаков, но не сообщает их точное произношение.",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "translation": "ты"
+        },
+        {
+          "hanzi": "他",
+          "pinyin": "tā",
+          "translation": "он"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "translation": "жить"
+        },
+        {
+          "hanzi": "休",
+          "pinyin": "xiū",
+          "translation": "отдыхать"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-hand",
+      "section": "radicals",
+      "title": "手 и 扌: действия рукой",
+      "explanation": "Форма 扌 часто связана с действиями. Значение глагола нельзя получить только из ключа: 打、找、拉 различаются целыми компонентами и контекстом.",
+      "examples": [
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "translation": "бить"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "translation": "искать"
+        },
+        {
+          "hanzi": "拉",
+          "pinyin": "lā",
+          "translation": "тянуть"
+        },
+        {
+          "hanzi": "推",
+          "pinyin": "tuī",
+          "translation": "толкать"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-mouth",
+      "section": "radicals",
+      "title": "口: рот, речь и не только",
+      "explanation": "口 часто встречается в знаках, связанных с ртом, едой или речью. Не путайте 口 и 囗: внешний охватывающий компонент в 国 относится к другому ключу.",
+      "examples": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "translation": "есть"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "translation": "пить"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "translation": "звать"
+        },
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "translation": "петь"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-heart",
+      "section": "radicals",
+      "title": "心 и 忄: чувства и мысль",
+      "explanation": "心 бывает внизу или в форме 忄 слева. Эти формы часто связаны с чувствами и мышлением, но объяснение конкретного слова всё равно нужно читать отдельно.",
+      "examples": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "translation": "думать или хотеть"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "translation": "занятой"
+        },
+        {
+          "hanzi": "怕",
+          "pinyin": "pà",
+          "translation": "бояться"
+        },
+        {
+          "hanzi": "情",
+          "pinyin": "qíng",
+          "translation": "чувство"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-wood",
+      "section": "radicals",
+      "title": "木: дерево, материал и предметы",
+      "explanation": "Компонент 木 встречается в названиях деревьев и деревянных предметов. Повтор компонента может образовать другой знак; это не правило, позволяющее произвольно изобретать иероглифы.",
+      "examples": [
+        {
+          "hanzi": "树",
+          "pinyin": "shù",
+          "translation": "дерево"
+        },
+        {
+          "hanzi": "林",
+          "pinyin": "lín",
+          "translation": "лес"
+        },
+        {
+          "hanzi": "森",
+          "pinyin": "sēn",
+          "translation": "густой лес"
+        },
+        {
+          "hanzi": "桌",
+          "pinyin": "zhuō",
+          "translation": "стол"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-structure",
+      "section": "radicals",
+      "title": "Лево–право, верх–низ и охват",
+      "explanation": "Сначала определите крупные части знака, затем порядок черт внутри них. Общие правила — сверху вниз и слева направо — имеют исключения, поэтому сверяйтесь с анимацией.",
+      "examples": [
+        {
+          "hanzi": "你",
+          "pinyin": "nǐ",
+          "translation": "структура слева направо"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "translation": "структура сверху вниз"
+        },
+        {
+          "hanzi": "国",
+          "pinyin": "guó",
+          "translation": "страна; охватывающая структура"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "translation": "спрашивать; полуохват"
+        }
+      ],
+      "table": {
+        "columns": [
+          "Модель",
+          "Пример",
+          "На что смотреть"
+        ],
+        "rows": [
+          [
+            "Лево–право",
+            "你",
+            "Узкая левая часть"
+          ],
+          [
+            "Верх–низ",
+            "想",
+            "Вертикальный баланс"
+          ],
+          [
+            "Охват",
+            "国",
+            "Закрывающая черта после внутренней части"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "radicals-phonetic",
+      "section": "radicals",
+      "title": "Смысловая и звуковая части",
+      "explanation": "Во многих фонетико-семантических знаках одна часть связана со смысловой областью, другая — с историческим звучанием. Современный тон и даже согласная могут различаться: подсказка не равна точному правилу чтения.",
+      "examples": [
+        {
+          "hanzi": "清",
+          "pinyin": "qīng",
+          "translation": "чистый"
+        },
+        {
+          "hanzi": "情",
+          "pinyin": "qíng",
+          "translation": "чувство"
+        },
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "translation": "ясный о погоде"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "translation": "просить"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "radicals-similar",
+      "section": "radicals",
+      "title": "Похожие знаки и порядок черт",
+      "explanation": "Сравнивайте количество черт, их длину и положение. Не заменяйте 少 на 小 или 土 на 士 по общему силуэту. Пишите по образцу, затем возвращайтесь к знаку по памяти.",
+      "examples": [
+        {
+          "hanzi": "土",
+          "pinyin": "tǔ",
+          "translation": "земля; нижняя горизонталь длиннее"
+        },
+        {
+          "hanzi": "士",
+          "pinyin": "shì",
+          "translation": "учёный или воин; верхняя горизонталь длиннее"
+        },
+        {
+          "hanzi": "未",
+          "pinyin": "wèi",
+          "translation": "ещё не; нижняя горизонталь длиннее"
+        },
+        {
+          "hanzi": "末",
+          "pinyin": "mò",
+          "translation": "конец; верхняя горизонталь длиннее"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-focus-shi-de",
+      "section": "grammar",
+      "title": "是…的: выделение обстоятельства",
+      "explanation": "Конструкция часто выделяет время, место или способ уже известного события. Она не является универсальным прошедшим временем. В ответе можно выделить обстоятельство, которое спрашивали.",
+      "examples": [
+        {
+          "hanzi": "我是昨天来的。",
+          "pinyin": "Wǒ shì zuótiān lái de.",
+          "translation": "Я приехал именно вчера."
+        },
+        {
+          "hanzi": "我们是坐火车去的。",
+          "pinyin": "Wǒmen shì zuò huǒchē qù de.",
+          "translation": "Мы поехали именно поездом."
+        },
+        {
+          "hanzi": "他是在北京认识她的。",
+          "pinyin": "Tā shì zài Běijīng rènshi tā de.",
+          "translation": "Он познакомился с ней в Пекине."
+        },
+        {
+          "hanzi": "这本书是谁买的？",
+          "pinyin": "Zhè běn shū shì shéi mǎi de?",
+          "translation": "Кто купил эту книгу?"
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-lian",
+      "section": "grammar",
+      "title": "连…都 / 也: даже",
+      "explanation": "连 выделяет неожиданный крайний случай. 都 или 也 стоит перед сказуемым. Смысл зависит от контекста: говорящий считает этот случай особенно показательным.",
+      "examples": [
+        {
+          "hanzi": "连小孩都知道。",
+          "pinyin": "Lián xiǎohái dōu zhīdào.",
+          "translation": "Даже дети знают."
+        },
+        {
+          "hanzi": "他连水都没喝。",
+          "pinyin": "Tā lián shuǐ dōu méi hē.",
+          "translation": "Он даже воды не выпил."
+        },
+        {
+          "hanzi": "连老师也笑了。",
+          "pinyin": "Lián lǎoshī yě xiào le.",
+          "translation": "Даже учитель засмеялся."
+        },
+        {
+          "hanzi": "我连一句话都没说。",
+          "pinyin": "Wǒ lián yí jù huà dōu méi shuō.",
+          "translation": "Я даже слова не сказал."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-zhi-yao",
+      "section": "grammar",
+      "title": "只要…就: достаточное условие",
+      "explanation": "只要 вводит условие, которого достаточно для результата. Это отличается от 只有…才, где условие необходимо. 不一定 может ослаблять утверждение о результате.",
+      "examples": [
+        {
+          "hanzi": "只要有时间，我就去。",
+          "pinyin": "Zhǐyào yǒu shíjiān, wǒ jiù qù.",
+          "translation": "Если будет время, я пойду."
+        },
+        {
+          "hanzi": "只要认真练习，就会进步。",
+          "pinyin": "Zhǐyào rènzhēn liànxí, jiù huì jìnbù.",
+          "translation": "Если усердно тренироваться, будет прогресс."
+        },
+        {
+          "hanzi": "只要你愿意，我们就可以开始。",
+          "pinyin": "Zhǐyào nǐ yuànyì, wǒmen jiù kěyǐ kāishǐ.",
+          "translation": "Если ты согласен, мы можем начать."
+        },
+        {
+          "hanzi": "只要天气好，我们就出去。",
+          "pinyin": "Zhǐyào tiānqì hǎo, wǒmen jiù chūqu.",
+          "translation": "Если погода хорошая, мы выйдем."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-zhi-you",
+      "section": "grammar",
+      "title": "只有…才: необходимое условие",
+      "explanation": "只有 обозначает ограничивающее необходимое условие. 才 стоит в главной части. Не заменяйте эту модель на 只要…就 без изменения смысла.",
+      "examples": [
+        {
+          "hanzi": "只有努力，才能成功。",
+          "pinyin": "Zhǐyǒu nǔlì, cái néng chénggōng.",
+          "translation": "Только приложив усилия, можно добиться успеха."
+        },
+        {
+          "hanzi": "只有你知道答案。",
+          "pinyin": "Zhǐyǒu nǐ zhīdào dá'àn.",
+          "translation": "Только ты знаешь ответ."
+        },
+        {
+          "hanzi": "只有周末我才有空。",
+          "pinyin": "Zhǐyǒu zhōumò wǒ cái yǒu kòng.",
+          "translation": "Только в выходные у меня есть свободное время."
+        },
+        {
+          "hanzi": "只有买票以后，才能进去。",
+          "pinyin": "Zhǐyǒu mǎi piào yǐhòu, cái néng jìnqu.",
+          "translation": "Войти можно только после покупки билета."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-ji-ran",
+      "section": "grammar",
+      "title": "既然…就: раз уж",
+      "explanation": "既然 вводит принимаемую как данность причину. Во второй части часто следует вывод, предложение или решение. Это не условие с неизвестным исходом.",
+      "examples": [
+        {
+          "hanzi": "既然来了，就坐一会儿吧。",
+          "pinyin": "Jìrán lái le, jiù zuò yíhuìr ba.",
+          "translation": "Раз уж пришёл, посиди немного."
+        },
+        {
+          "hanzi": "既然你同意，我们就开始吧。",
+          "pinyin": "Jìrán nǐ tóngyì, wǒmen jiù kāishǐ ba.",
+          "translation": "Раз ты согласен, давай начнём."
+        },
+        {
+          "hanzi": "既然下雨了，就别出去了。",
+          "pinyin": "Jìrán xiàyǔ le, jiù bié chūqu le.",
+          "translation": "Раз идёт дождь, лучше не выходить."
+        },
+        {
+          "hanzi": "既然决定了，就别犹豫。",
+          "pinyin": "Jìrán juédìng le, jiù bié yóuyù.",
+          "translation": "Раз решил, не сомневайся."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-ji-shi",
+      "section": "grammar",
+      "title": "即使…也: даже если",
+      "explanation": "即使 вводит гипотетическое неблагоприятное условие; 也 показывает, что результат всё равно сохраняется. 虽然 обычно представляет обстоятельство как факт.",
+      "examples": [
+        {
+          "hanzi": "即使下雨，我也要去。",
+          "pinyin": "Jíshǐ xiàyǔ, wǒ yě yào qù.",
+          "translation": "Даже если пойдёт дождь, я всё равно пойду."
+        },
+        {
+          "hanzi": "即使很忙，他也每天运动。",
+          "pinyin": "Jíshǐ hěn máng, tā yě měitiān yùndòng.",
+          "translation": "Даже когда занят, он ежедневно занимается спортом."
+        },
+        {
+          "hanzi": "即使失败，也不要放弃。",
+          "pinyin": "Jíshǐ shībài, yě bú yào fàngqì.",
+          "translation": "Даже если потерпишь неудачу, не сдавайся."
+        },
+        {
+          "hanzi": "即使你不说，我也知道。",
+          "pinyin": "Jíshǐ nǐ bù shuō, wǒ yě zhīdào.",
+          "translation": "Даже если ты не скажешь, я всё равно знаю."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-wu-lun",
+      "section": "grammar",
+      "title": "无论…都: независимо от",
+      "explanation": "После 无论 часто идёт вопросительное слово или перечисление альтернатив. 都 / 也 в главной части выражает неизменность результата.",
+      "examples": [
+        {
+          "hanzi": "无论去哪儿，我都带着这本书。",
+          "pinyin": "Wúlùn qù nǎr, wǒ dōu dàizhe zhè běn shū.",
+          "translation": "Куда бы я ни ехал, я беру эту книгу."
+        },
+        {
+          "hanzi": "无论谁来，都欢迎。",
+          "pinyin": "Wúlùn shéi lái, dōu huānyíng.",
+          "translation": "Кто бы ни пришёл, всем рады."
+        },
+        {
+          "hanzi": "无论多忙，我都要吃早饭。",
+          "pinyin": "Wúlùn duō máng, wǒ dōu yào chī zǎofàn.",
+          "translation": "Как бы я ни был занят, я завтракаю."
+        },
+        {
+          "hanzi": "无论成功还是失败，我们都会继续。",
+          "pinyin": "Wúlùn chénggōng háishi shībài, wǒmen dōu huì jìxù.",
+          "translation": "Добьёмся успеха или потерпим неудачу, мы продолжим."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-bu-dan",
+      "section": "grammar",
+      "title": "不但…而且: добавление с усилением",
+      "explanation": "Конструкция связывает два совместимых утверждения. При общем подлежащем оно часто стоит перед 不但; при разных подлежащих 不但 может предшествовать первому.",
+      "examples": [
+        {
+          "hanzi": "他不但会说中文，而且会写汉字。",
+          "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě Hànzì.",
+          "translation": "Он не только говорит по-китайски, но и пишет иероглифы."
+        },
+        {
+          "hanzi": "这家店不但便宜，而且服务很好。",
+          "pinyin": "Zhè jiā diàn búdàn piányi, érqiě fúwù hěn hǎo.",
+          "translation": "В этом магазине не только низкие цены, но и хорошее обслуживание."
+        },
+        {
+          "hanzi": "她不但认真，而且很有耐心。",
+          "pinyin": "Tā búdàn rènzhēn, érqiě hěn yǒu nàixīn.",
+          "translation": "Она не только старательна, но и терпелива."
+        },
+        {
+          "hanzi": "这里不但安静，而且交通方便。",
+          "pinyin": "Zhèlǐ búdàn ānjìng, érqiě jiāotōng fāngbiàn.",
+          "translation": "Здесь не только тихо, но и удобно добираться."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-yu-qi",
+      "section": "grammar",
+      "title": "与其…不如: предпочтение альтернативы",
+      "explanation": "Говорящий сопоставляет два действия и предпочитает второе. Обе части должны быть логически сопоставимы; 不如 не всегда означает буквальное сравнение качества предметов.",
+      "examples": [
+        {
+          "hanzi": "与其等，不如现在出发。",
+          "pinyin": "Yǔqí děng, bùrú xiànzài chūfā.",
+          "translation": "Чем ждать, лучше отправиться сейчас."
+        },
+        {
+          "hanzi": "与其担心，不如做好准备。",
+          "pinyin": "Yǔqí dānxīn, bùrú zuò hǎo zhǔnbèi.",
+          "translation": "Чем беспокоиться, лучше подготовиться."
+        },
+        {
+          "hanzi": "与其争论，不如试一试。",
+          "pinyin": "Yǔqí zhēnglùn, bùrú shì yi shì.",
+          "translation": "Чем спорить, лучше попробовать."
+        },
+        {
+          "hanzi": "与其坐车，不如走路。",
+          "pinyin": "Yǔqí zuò chē, bùrú zǒulù.",
+          "translation": "Чем ехать, лучше пройти пешком."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-chu-fei",
+      "section": "grammar",
+      "title": "除非…否则: исключение из условия",
+      "explanation": "除非 вводит исключительное условие. 否则 обозначает результат, который наступит без него. Не теряйте отрицание: 除非你来，否则我不去 — без твоего прихода я не пойду.",
+      "examples": [
+        {
+          "hanzi": "除非下雨，否则我们按计划出发。",
+          "pinyin": "Chúfēi xiàyǔ, fǒuzé wǒmen àn jìhuà chūfā.",
+          "translation": "Если только не пойдёт дождь, отправимся по плану."
+        },
+        {
+          "hanzi": "除非你同意，否则我不会告诉别人。",
+          "pinyin": "Chúfēi nǐ tóngyì, fǒuzé wǒ bú huì gàosu biérén.",
+          "translation": "Без твоего согласия я другим не расскажу."
+        },
+        {
+          "hanzi": "除非有急事，否则别打断他。",
+          "pinyin": "Chúfēi yǒu jíshì, fǒuzé bié dǎduàn tā.",
+          "translation": "Не перебивай его, если нет срочного дела."
+        },
+        {
+          "hanzi": "除非买到票，否则我们去不了。",
+          "pinyin": "Chúfēi mǎi dào piào, fǒuzé wǒmen qùbuliǎo.",
+          "translation": "Если не купим билеты, поехать не сможем."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-gang",
+      "section": "grammar",
+      "title": "刚 и 刚才",
+      "explanation": "刚 — наречие, обычно непосредственно перед действием; 刚才 — слово времени «только что, немного раньше». С 刚才 можно указать место или противопоставить прошлый момент нынешнему.",
+      "examples": [
+        {
+          "hanzi": "我刚到。",
+          "pinyin": "Wǒ gāng dào.",
+          "translation": "Я только что приехал."
+        },
+        {
+          "hanzi": "他刚走。",
+          "pinyin": "Tā gāng zǒu.",
+          "translation": "Он только что ушёл."
+        },
+        {
+          "hanzi": "刚才你去哪儿了？",
+          "pinyin": "Gāngcái nǐ qù nǎr le?",
+          "translation": "Куда ты только что ходил?"
+        },
+        {
+          "hanzi": "刚才我在开会。",
+          "pinyin": "Gāngcái wǒ zài kāihuì.",
+          "translation": "Я только что был на совещании."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-you-zai",
+      "section": "grammar",
+      "title": "又 и 再: повторение",
+      "explanation": "又 обычно относится к уже произошедшему повтору; 再 — к следующему или предполагаемому повторению. Это ориентир, а не запрет на все другие контексты; смотрите на смысл целой фразы.",
+      "examples": [
+        {
+          "hanzi": "他又迟到了。",
+          "pinyin": "Tā yòu chídào le.",
+          "translation": "Он снова опоздал."
+        },
+        {
+          "hanzi": "明天再来吧。",
+          "pinyin": "Míngtiān zài lái ba.",
+          "translation": "Приходи завтра ещё раз."
+        },
+        {
+          "hanzi": "请再说一遍。",
+          "pinyin": "Qǐng zài shuō yí biàn.",
+          "translation": "Повторите, пожалуйста, ещё раз."
+        },
+        {
+          "hanzi": "今天又下雨了。",
+          "pinyin": "Jīntiān yòu xiàyǔ le.",
+          "translation": "Сегодня снова пошёл дождь."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-cai-jiu",
+      "section": "grammar",
+      "title": "才 и 就: ожидание говорящего",
+      "explanation": "才 часто подчёркивает «только тогда / лишь», 就 — раннее или лёгкое наступление. Сравнивайте при одинаковом времени: разница может быть в оценке, а не в часах.",
+      "examples": [
+        {
+          "hanzi": "他八点就来了。",
+          "pinyin": "Tā bā diǎn jiù lái le.",
+          "translation": "Он пришёл уже в восемь."
+        },
+        {
+          "hanzi": "他八点才来。",
+          "pinyin": "Tā bā diǎn cái lái.",
+          "translation": "Он придёт только в восемь."
+        },
+        {
+          "hanzi": "这本书才十块钱。",
+          "pinyin": "Zhè běn shū cái shí kuài qián.",
+          "translation": "Эта книга стоит всего десять юаней."
+        },
+        {
+          "hanzi": "我一看就明白了。",
+          "pinyin": "Wǒ yí kàn jiù míngbai le.",
+          "translation": "Я сразу понял, как только посмотрел."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-cha-dian",
+      "section": "grammar",
+      "title": "差点儿: едва не",
+      "explanation": "差点儿 обозначает близость к событию, которое обычно не произошло. С отрицанием смысл зависит от желательности результата и разговорного употребления; начинайте с ясных примеров без двойной неоднозначности.",
+      "examples": [
+        {
+          "hanzi": "我差点儿摔倒。",
+          "pinyin": "Wǒ chàdiǎnr shuāidǎo.",
+          "translation": "Я чуть не упал."
+        },
+        {
+          "hanzi": "他差点儿迟到。",
+          "pinyin": "Tā chàdiǎnr chídào.",
+          "translation": "Он чуть не опоздал."
+        },
+        {
+          "hanzi": "我差点儿忘了带钥匙。",
+          "pinyin": "Wǒ chàdiǎnr wàng le dài yàoshi.",
+          "translation": "Я чуть не забыл взять ключи."
+        },
+        {
+          "hanzi": "杯子差点儿掉下来。",
+          "pinyin": "Bēizi chàdiǎnr diào xiàlai.",
+          "translation": "Чашка чуть не упала."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-ning-ke",
+      "section": "grammar",
+      "title": "宁可…也不: решительное предпочтение",
+      "explanation": "Говорящий согласен на первое действие, лишь бы избежать второго. Конструкция выражает выбор или установку, а не объективную оценку вариантов.",
+      "examples": [
+        {
+          "hanzi": "我宁可走路，也不想等车。",
+          "pinyin": "Wǒ nìngkě zǒulù, yě bù xiǎng děng chē.",
+          "translation": "Я лучше пойду пешком, чем буду ждать автобус."
+        },
+        {
+          "hanzi": "他宁可少睡，也不愿迟到。",
+          "pinyin": "Tā nìngkě shǎo shuì, yě bú yuàn chídào.",
+          "translation": "Он лучше поспит меньше, чем опоздает."
+        },
+        {
+          "hanzi": "我宁可自己做，也不愿麻烦你。",
+          "pinyin": "Wǒ nìngkě zìjǐ zuò, yě bú yuàn máfan nǐ.",
+          "translation": "Я лучше сделаю сам, чем буду тебя беспокоить."
+        },
+        {
+          "hanzi": "她宁可慢一点，也不愿出错。",
+          "pinyin": "Tā nìngkě màn yìdiǎn, yě bú yuàn chūcuò.",
+          "translation": "Она лучше сделает медленнее, чем допустит ошибку."
+        }
+      ],
+      "table": null
+    },
+    {
+      "id": "grammar-lai-buji",
+      "section": "grammar",
+      "title": "来得及 / 来不及: успеть по времени",
+      "explanation": "Комплемент 得及 обозначает возможность успеть; 不及 — нехватку времени. Это отличается от 会 «уметь» и от 能 в общем значении возможности.",
+      "examples": [
+        {
+          "hanzi": "现在出发还来得及。",
+          "pinyin": "Xiànzài chūfā hái láidejí.",
+          "translation": "Если отправиться сейчас, ещё успеем."
+        },
+        {
+          "hanzi": "我来不及吃早饭了。",
+          "pinyin": "Wǒ láibují chī zǎofàn le.",
+          "translation": "Я уже не успеваю позавтракать."
+        },
+        {
+          "hanzi": "你来得及吗？",
+          "pinyin": "Nǐ láidejí ma?",
+          "translation": "Ты успеешь?"
+        },
+        {
+          "hanzi": "恐怕来不及了。",
+          "pinyin": "Kǒngpà láibují le.",
+          "translation": "Боюсь, уже не успеваем."
+        }
+      ],
+      "table": null
+    }
+  ]
+}
